@@ -1,18 +1,22 @@
-REMONTAR PT - PROTOTIPO
+REMONTAR PT - VERSAO INICIAL 1.0.0
 
 Requisitos: Windows x64, .NET Desktop Runtime 10 x64 e o cliente beta suportado.
 Mantenha todos os arquivos desta pasta juntos.
 
 1. Abra RemontarPT.exe.
-2. Atualize os clientes e selecione o ID do personagem lider de uma PT.
-3. Use Remontar PT ou Definir atalho para escolher sua tecla.
-4. Os convidados devem aceitar os convites no jogo.
+2. Abra a lista Cliente do jogo e selecione o lider: aparece somente o nick ou o PID quando o nick nao esta disponivel.
+3. Use Configurar hotkey ou Iniciar remontagem.
+4. A ferramenta termina apos solicitar os convites, sem esperar aceitacao no jogo.
 
 O atalho atua no cliente selecionado, inclusive em segundo plano.
-Parar impede novos comandos, sem desfazer os ja solicitados.
-Falha ou grupo incompleto: confira o jogo e atualize os clientes antes de tentar novamente.
-Preferencias e logs: %LOCALAPPDATA%\RemontarPT\
+Durante a execucao, o botao mostra Remontando... e bloqueia acionamentos simultaneos.
+Fechar a janela cancela os proximos comandos, sem desfazer os ja solicitados.
+Falha: popup nativo e arquivo de erro em %LOCALAPPDATA%\RemontarPT\logs\
+Sucesso nao gera popup nem log. Preferencias: %LOCALAPPDATA%\RemontarPT\config.json
 
 O fluxo foi testado em processos reais ate tres integrantes pelos auxiliares de investigacao.
-O prototipo .NET passou por simulacoes, leitura real e verificacao de interface/hotkeys.
+A versao .NET passou por simulacoes, leitura real e verificacao de interface/hotkeys.
 Nao realiza operacoes ao abrir a janela; nao aceita pelos outros jogadores.
+Atualizacao de nick/velocidade: 44 verificacoes simuladas; expulsao confirma o conjunto restante sem espera duplicada.
+Interface compacta: 19 verificacoes; conclusao sem aguardar aceitacao.
+O tempo de aceitacao dos convidados continua dependendo de cada jogador.

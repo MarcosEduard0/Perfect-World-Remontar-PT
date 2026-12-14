@@ -27,8 +27,7 @@ internal static class LocalFiles
     public static Preferences Load()
     {
         if (!File.Exists(SettingsPath)) return new();
-        try { return JsonSerializer.Deserialize<Preferences>(File.ReadAllText(SettingsPath)) ?? new(); }
-        catch (JsonException) { return new(); }
+        return JsonSerializer.Deserialize<Preferences>(File.ReadAllText(SettingsPath)) ?? new();
     }
     public static void Save(Preferences settings)
     {
@@ -38,24 +37,14 @@ internal static class LocalFiles
         File.Move(temporary, SettingsPath, true);
     }
 }
-internal sealed class RunLog : IDisposable
+
+internal interface IPreferencesStore
 {
-    private readonly StreamWriter _writer;
-    private readonly object _sync = new();
-    public string Path { get; }
-    public RunLog()
-    {
-        Directory.CreateDirectory(LocalFiles.Logs);
-        Path = System.IO.Path.Combine(LocalFiles.Logs, $"{DateTime.Now:yyyyMMdd-HHmmss}-{Guid.NewGuid():N}.jsonl");
-        _writer = new StreamWriter(new FileStream(Path, FileMode.CreateNew, FileAccess.Write, FileShare.Read));
-    }
-    public void Write(string name, object? data)
-    {
-        lock (_sync)
-        {
-            _writer.WriteLine(JsonSerializer.Serialize(new { utc = DateTimeOffset.UtcNow, @event = name, data }));
-            _writer.Flush();
-        }
-    }
-    public void Dispose() { lock (_sync) _writer.Dispose(); }
+    Preferences Load();
+    void Save(Preferences settings);
+}
+internal sealed class PreferencesStore : IPreferencesStore
+{
+    public Preferences Load() => LocalFiles.Load();
+    public void Save(Preferences settings) => LocalFiles.Save(settings);
 }

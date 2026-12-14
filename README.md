@@ -1,8 +1,8 @@
 # Perfect World — Remontar PT
 
-Protótipo Windows em C#/.NET 10 WinForms x64, com seleção do cliente, botão manual **Remontar PT**, atalho global configurável, progresso, cancelamento e registro das operações. Suporta o perfil beta identificado nesta investigação. O fluxo foi testado em processos reais com dois e três integrantes pelos auxiliares; o protótipo .NET passou por testes simulados, leitura real e conferência da interface/registro de hotkey, sem disparar nova remontagem automaticamente.
+Versão inicial **1.0.0** em C#/.NET 10 WinForms x64. Janela compacta com título **Remontar grupo**, dropdown **Cliente do jogo**, botão **Configurar hotkey** e ação azul **Iniciar remontagem**. A lista se atualiza ao abrir o dropdown; a tecla configurada aparece no próprio botão. Registros são criados somente quando ocorre erro, acompanhado de popup nativo. A execução termina após solicitar os convites, sem esperar aceitação; as confirmações das etapas anteriores são mantidas.
 
-Abra [app/RemontarPT.exe](app/RemontarPT.exe). Selecione o cliente líder e use o botão ou **Definir atalho…**. Os integrantes aceitam os convites no jogo. Consulte o [guia do protótipo](docs/USAR_PROTOTIPO.md) para uso, requisitos, compilação e limites.
+Abra [app/RemontarPT.exe](app/RemontarPT.exe). O dropdown mostra apenas o nick do personagem ou, quando indisponível, seu PID. Selecione o líder; configure a hotkey ou clique em **Iniciar remontagem**. Durante a operação, o botão mostra **Remontando...** e impede duplicação. A aceitação dos convites ocorre no jogo e não bloqueia a conclusão da ferramenta. A validação inclui 44 verificações do núcleo e 19 da interface, sem disparar ações reais na refatoração. Consulte o [guia de uso](docs/USAR_PROTOTIPO.md) para requisitos, compilação e limites.
 
 ```powershell
 # Compilar/publicar em app/ (feche o protótipo antes).
@@ -14,7 +14,11 @@ dotnet run --project dotnet/RemontarPT.Tests/RemontarPT.Tests.csproj -c Release
 
 O projeto também preserva a análise de `Bot onmyown.exe` e `elementclient_64_beta.exe`, limitada à identificação de personagens, leitura do grupo, hotkey e remontagem. O bot antigo não é executado pelo protótipo.
 
+Para desenvolver no Visual Studio, abra [RemontarPT.sln](RemontarPT.sln), na raiz. A solução reúne interface, núcleo e testes. Defina **RemontarPT** como projeto de inicialização e use F5. O Visual Studio precisa oferecer suporte a .NET 10 e desenvolvimento Desktop .NET. Para compilar tudo pela linha de comando: `dotnet build RemontarPT.sln -c Release`.
+
 Leia o [relatório técnico](docs/ANALISE_REMONTAR_PT.md) para as descobertas, pseudocódigo conceitual, funções/endereços, limitações e proposta de arquitetura. [AGENTS.md](AGENTS.md) direciona o agente ao [catálogo central](../../AGENTS.md) e à skill utilizada.
+
+Para continuar o desenvolvimento, consulte o [handoff de memória e chamadas nativas](docs/HANDOFF_MEMORIA.md), com perfil, fluxo, evidências e limites.
 
 ## Estrutura
 

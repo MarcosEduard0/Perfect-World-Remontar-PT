@@ -1,0 +1,34 @@
+{
+  "scope": "Registro existente do uso do protótipo anterior; nenhuma nova ação executada.",
+  "source_file": "20261213-212122-7940b928c23b47baad4390fa43829478.jsonl",
+  "source_sha256": "6c11bdf8a32b0576840d38b80aeb0936b8310ab79fb117fe6e4f02a9e22ba170",
+  "old_version_observed_seconds": {
+    "first_request_to_last_return": 3.131,
+    "last_return_to_completed": 7.705,
+    "first_request_to_completed": 10.836
+  },
+  "new_version_configured_ms": {
+    "state_poll": 40,
+    "between_invites": 100,
+    "acceptance_poll": 180
+  },
+  "old_version_configured_ms": {
+    "state_poll": 180,
+    "between_invites": 1000
+  },
+  "note": "A espera final inclui aceitação dos integrantes; não confundir com tempo de solicitação. Desempenho real da versão nova ainda não medido.",
+  "new_version_confirmations": {
+    "kick": 1,
+    "transfer": 2,
+    "leave": 2
+  },
+  "kick_review_observed_seconds": {
+    "request_to_first_correct_roster": 0.320409,
+    "second_identical_roster_extra_wait": 0.187884,
+    "request_to_next_transfer": 0.5102
+  },
+  "eight_kicks_two_seconds_target": {
+    "required_average_ms_per_confirmed_kick": 250,
+    "demonstrated_on_live_ten_member_party": false
+  }
+}

@@ -3,7 +3,7 @@
 /ferramentas/python_libs/
 __pycache__/
 *.pyc
-/.vs/
+**/.vs/
 /.venv/
 
 # Banco Ghidra local: preservar junto ao .gpr e incluir no backup.

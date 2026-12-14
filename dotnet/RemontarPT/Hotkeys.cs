@@ -44,7 +44,7 @@ internal sealed class HotkeyDialog : Form
     public HotkeyChord? Chord { get; private set; }
     public HotkeyDialog()
     {
-        Text = "Definir atalho";
+        Text = "Configurar hotkey";
         Font = new Font("Segoe UI", 10);
         ClientSize = new Size(430, 155);
         FormBorderStyle = FormBorderStyle.FixedDialog;

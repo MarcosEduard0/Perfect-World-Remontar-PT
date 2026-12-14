@@ -6,9 +6,9 @@ using Microsoft.Win32.SafeHandles;
 
 namespace RemontarPT.Core;
 
-public sealed record ClientInfo(int Pid, long CreationTime, ulong Base, uint PlayerId, uint? LeaderId, uint[] Members, string WindowTitle)
+public sealed record ClientInfo(int Pid, long CreationTime, ulong Base, uint PlayerId, uint? LeaderId, uint[] Members, string WindowTitle, string? CharacterName = null)
 {
-    public override string ToString() => $"ID {PlayerId} · PID {Pid} · {(LeaderId == PlayerId ? "Líder" : LeaderId.HasValue ? "Integrante" : "Sem PT")} · {Members.Length} na PT";
+    public override string ToString() => string.IsNullOrWhiteSpace(CharacterName) ? $"PID {Pid}" : CharacterName;
 }
 
 public sealed class NativeGameClient : IGameClient
@@ -70,7 +70,8 @@ public sealed class NativeGameClient : IGameClient
                 {
                     using var client = new NativeGameClient(process.Id, null, false, null);
                     var state = client.Read();
-                    clients.Add(new(process.Id, client._creation, client._base, state.PlayerId, state.LeaderId, state.Members, process.MainWindowTitle));
+                    clients.Add(new(process.Id, client._creation, client._base, state.PlayerId, state.LeaderId, state.Members, process.MainWindowTitle,
+                        client.TryReadCharacterName(state.PlayerId)));
                 }
                 catch (Exception ex) { errors.Add($"PID {process.Id}: {ex.Message}"); }
             }
@@ -96,6 +97,31 @@ public sealed class NativeGameClient : IGameClient
     private ulong U64(ulong address) => BitConverter.ToUInt64(Bytes(address, 8));
     private uint U32(ulong address) => BitConverter.ToUInt32(Bytes(address, 4));
     private ulong Host() => U64(U64(U64(_base + 0x1becd78) + 0x38) + 0x78);
+
+    private string? TryReadCharacterName(uint expectedId)
+    {
+        // Campo sustentado pelo handler de convite e validado nos três clientes.
+        // O nome é opcional e nunca substitui ID/instância como identidade.
+        try
+        {
+            var host = Host();
+            if (U32(host + 0x948) != expectedId) return null;
+            var pointer = U64(host + 0xd48);
+            var bytes = new List<byte>(128);
+            for (var index = 0; index < 64; index++)
+            {
+                var unit = Bytes(pointer + (ulong)index * 2, 2);
+                bytes.AddRange(unit);
+                if (unit[0] == 0 && unit[1] == 0) break;
+            }
+            if (Host() != host || U32(host + 0x948) != expectedId || U64(host + 0xd48) != pointer) return null;
+            return CharacterNames.Decode(bytes.ToArray());
+        }
+        catch (Exception ex) when (ex is InvalidOperationException or InvalidDataException)
+        {
+            return null;
+        }
+    }
 
     public PartySnapshot Read()
     {

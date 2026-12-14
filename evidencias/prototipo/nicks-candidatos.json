@@ -1,0 +1,71 @@
+{
+  "scope": "Consulta limitada de campos de nome indicados por evidências estáticas; sem ações.",
+  "processes": [
+    {
+      "pid": 624,
+      "player_id": 382720,
+      "host": "0x1b176400",
+      "name_candidates": [
+        {
+          "offset": "0xd48",
+          "pointer": "0xabe033ac",
+          "text": "KNT_Raizon_"
+        },
+        {
+          "offset": "0xd58",
+          "pointer": "0x7",
+          "error": "Ponteiro fora dos limites"
+        },
+        {
+          "offset": "0xd68",
+          "pointer": "0x3f4ccccd00000001",
+          "error": "Ponteiro fora dos limites"
+        }
+      ]
+    },
+    {
+      "pid": 44356,
+      "player_id": 667936,
+      "host": "0xac6234e0",
+      "name_candidates": [
+        {
+          "offset": "0xd48",
+          "pointer": "0xcb996edc",
+          "text": "Jozao"
+        },
+        {
+          "offset": "0xd58",
+          "pointer": "0xe",
+          "error": "Ponteiro fora dos limites"
+        },
+        {
+          "offset": "0xd68",
+          "pointer": "0x3f4ccccd00000001",
+          "error": "Ponteiro fora dos limites"
+        }
+      ]
+    },
+    {
+      "pid": 81944,
+      "player_id": 718128,
+      "host": "0xbc127040",
+      "name_candidates": [
+        {
+          "offset": "0xd48",
+          "pointer": "0xe4f9161c",
+          "text": "Adorador"
+        },
+        {
+          "offset": "0xd58",
+          "pointer": "0xd",
+          "error": "Ponteiro fora dos limites"
+        },
+        {
+          "offset": "0xd68",
+          "pointer": "0x3f4ccccd00000001",
+          "error": "Ponteiro fora dos limites"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "scope": "Somente leitura pelo leitor .NET; nenhuma rotina de a\u00E7\u00E3o chamada.",
+  "clients": [
+    {
+      "Pid": 624,
+      "CreationTime": 134416794462944170,
+      "Base": 5368709120,
+      "PlayerId": 382720,
+      "LeaderId": 382720,
+      "Members": [
+        382720,
+        667936,
+        718128
+      ],
+      "WindowTitle": "The Classic PW 1.8.7",
+      "CharacterName": "KNT_Raizon_"
+    },
+    {
+      "Pid": 44356,
+      "CreationTime": 134416794422615339,
+      "Base": 5368709120,
+      "PlayerId": 667936,
+      "LeaderId": 382720,
+      "Members": [
+        382720,
+        667936,
+        718128
+      ],
+      "WindowTitle": "The Classic PW 1.8.7",
+      "CharacterName": "Jozao"
+    },
+    {
+      "Pid": 81944,
+      "CreationTime": 134416795248681607,
+      "Base": 5368709120,
+      "PlayerId": 718128,
+      "LeaderId": 382720,
+      "Members": [
+        382720,
+        667936,
+        718128
+      ],
+      "WindowTitle": "The Classic PW 1.8.7",
+      "CharacterName": "Adorador"
+    }
+  ],
+  "errors": []
+}

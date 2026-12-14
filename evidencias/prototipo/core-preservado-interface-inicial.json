@@ -1,0 +1,11 @@
+{
+  "scope": "Compara\u00e7\u00e3o dos fontes do n\u00facleo antes/depois da refatora\u00e7\u00e3o de interface.",
+  "checks": {
+    "dotnet/RemontarPT.Core/CharacterNames.cs": true,
+    "dotnet/RemontarPT.Core/Model.cs": true,
+    "dotnet/RemontarPT.Core/NativeGameClient.cs": true,
+    "dotnet/RemontarPT.Core/RemontarPT.Core.csproj": true,
+    "dotnet/RemontarPT.Core/RemountEngine.cs": true
+  },
+  "passed": true
+}

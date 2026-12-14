@@ -1,0 +1,10 @@
+{
+    "pid":  50100,
+    "scope":  "Leitura dos itens do seletor por mensagens de consulta, sem escolher item nem acionar botoes",
+    "client_count":  3,
+    "client_items":  [
+                         "KNT_Raizon_ · ID 382720 · PID 624 · Integrante · 4 na PT",
+                         "Jozao · ID 667936 · PID 44356 · Sem PT · 0 na PT",
+                         "Adorador · ID 718128 · PID 81944 · Sem PT · 0 na PT"
+                     ]
+}

@@ -29,4 +29,4 @@ public interface IGameClient : IDisposable
     void Invoke(GameAction action, uint target, CancellationToken cancellation);
 }
 public sealed record RunProgress(string Message, int Done, int Total, uint[] OriginalIds);
-public sealed record RunResult(bool Reformed, int InvitationsRequested, int MembersPresent);
+public sealed record RunResult(int InvitationsRequested);

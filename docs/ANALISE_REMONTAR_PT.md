@@ -207,7 +207,7 @@ Essas referências ajudam a entender por que a sequência depende do servidor e 
 | **Comprovado estático** | Classes/métodos, associação janela→PID, leitura de nomes/IDs, snapshot dos IDs, escolha de `Last()`, hotkey 14, sequência e esperas, uso de memória remota/threads, handlers nativos e descompasso do destino de envio. |
 | **Observado em execução** | Captura de identidade/líder/integrantes (13), transferência/saída (14), reconvite e nova PT de dois (16), expulsão e nova PT de três (17), todos com evidências de estado. Protótipo .NET: leitura real e UI/hotkeys verificados sem disparar ações (18). Sem execução do bot antigo, patches ou automação do aceite. |
 | **Contexto informado pelo usuário** | O bot é de outra versão e não funciona nesta. O objetivo é compreender e adaptar o mecanismo para o beta, não demonstrar compatibilidade entre as amostras. Não foi feita reprodução operacional desse relato. |
-| **Não determinado** | Build original exata do bot, compatibilidade completa entre fonte e servidor em uso, atualizações de perfil em outros componentes, nomes no perfil beta, PTs maiores que três em execução real, recusas/expiração/desconexões, reset da instância e cobertura de todas as condições de erro. |
+| **Não determinado** | Build original exata do bot, compatibilidade completa entre fonte e servidor em uso, atualizações de perfil em outros componentes, nomes dos integrantes remotos na apresentação, PTs maiores que três em execução real, recusas/expiração/desconexões, reset da instância e cobertura de todas as condições de erro. O nick local foi fechado na seção 19. |
 
 ## 10. Viabilidade e arquitetura proposta
 
@@ -451,3 +451,75 @@ Cancelamento impede os próximos comandos; chamada pendente pode levar até 5 s 
 - [Manifesto da publicação](../evidencias/prototipo/publicacao.json) identifica os arquivos distribuídos e seus hashes.
 
 **Limites:** o fluxo real de ações foi validado pelos auxiliares Python com até três integrantes. O acionamento físico de botão/hotkey para efetuar uma remontagem .NET não foi disparado automaticamente nesta entrega. O protótipo ainda requer esse teste manual; nomes dos personagens, nove convites, outras versões, falhas reais de rede, uso contínuo e efeito na dungeon continuam sem homologação. Os originais foram preservados e não houve bypass de mecanismos de proteção.
+
+## 19. Identificação por nick e redução de esperas
+
+Após o protótipo inicial, o usuário solicitou mostrar o nick quando disponível e acelerar a remontagem. A análise reutilizou o handler `FUN_140aa3e20`: o fluxo de convite utiliza o campo de nome `+0xd48` do objeto de jogador. A consulta limitada ao host dos três clientes corroborou esse campo como ponteiro para UTF-16LE terminado em NUL. Não foram transplantados os campos antigos `+0xd68` do bot ou inferidos nomes a partir do título da janela.
+
+| PID observado | ID | Nick lido |
+| --- | --- | --- |
+| 624 | 382720 | KNT_Raizon_ |
+| 44356 | 667936 | Jozao |
+| 81944 | 718128 | Adorador |
+
+Evidências: [consulta limitada dos campos candidatos](../evidencias/prototipo/nicks-candidatos.json) e [leitura .NET com nicks e PT de três](../evidencias/prototipo/leitura-nicks-dotnet.json). Em `NativeGameClient`, a leitura opcional revalida host, ID e ponteiro, limita-se a 128 bytes e exige terminador/UTF-16 válido. Falha de nome mantém o cliente com fallback ID/PID. O nome não substitui a identidade numérica nem altera a escolha dos alvos das operações. Os nomes dos integrantes remotos ainda não foram adicionados à apresentação da lista original.
+
+### Registro do uso real da primeira versão .NET
+
+Foi encontrado um registro já existente de uso do protótipo, com uma expulsão, transferência, saída, dois convites e confirmação da nova PT de três. Não foi acionada uma operação adicional para obter esse registro. A [cópia preservada](../evidencias/prototipo/desempenho-baseline-v1.jsonl) complementa os testes anteriores: demonstra um fluxo real da primeira implementação .NET, incluindo retorno das rotinas e confirmação pelo próprio cliente local.
+
+Nesse registro, do primeiro comando ao retorno do último convite transcorreram **3,131 s**. Até a confirmação final transcorreram mais **7,705 s**, totalizando **10,836 s**. A parte final inclui a aceitação e a propagação do estado, não apenas a execução da automação. Métricas e hash do registro estão em [analise-tempos-v1-v2.json](../evidencias/prototipo/analise-tempos-v1-v2.json). É uma amostra, não um benchmark controlado.
+
+### Alterações na temporização
+
+| Espera | Primeira versão | Atualização |
+| --- | --- | --- |
+| Poll de estado durante ações | 180 ms | 40 ms |
+| Pausa explícita entre convites | 1.000 ms | 100 ms |
+| Leitura inicial e antes de cada convite | Duas amostras separadas por poll | Uma captura consistente, com repetição somente se transitória |
+| Confirmação após expulsão | Duas amostras | Uma captura consistente com o conjunto restante exato; nova leitura antes da próxima ação |
+| Confirmação após transferência e saída | Duas amostras | Duas amostras, preservadas |
+| Poll durante espera de aceitação | 180 ms | 180 ms, para evitar consulta intensa durante espera humana |
+
+O leitor já confere campos/slots antes de devolver uma captura. Após revisão solicitada pelo usuário, a expulsão também deixou de esperar uma segunda captura idêntica: precisa observar exatamente os IDs restantes, sem o expulso, com líder preservado; a próxima ação confere novamente esse conjunto. Isso remove uma espera de estabilização duplicada sem declarar sucesso pelo simples retorno da rotina. Transferência/saída continuam com duas amostras. Os timeouts e a interrupção diante de falha/incerteza foram preservados. `all_invites_requested` registra o tempo antes da aceitação, e o progresso informa quantos convites foram solicitados.
+
+No registro anterior, o comando de expulsão começou em `00:21:22.3021701Z`, a primeira captura com a lista correta ocorreu em `00:21:22.6225788Z` e uma segunda captura igual em `00:21:22.8104632Z`. Foram aproximadamente **188 ms adicionais** após a remoção já observada, e **510 ms** do pedido de expulsão ao pedido de transferência. Isso não é um segundo por integrante: os 3,131 s citados acima abrangem o fluxo inteiro de três, incluindo dois convites. Para oito expulsões em dois segundos, a média por remoção deve ficar em até 250 ms. A revisão elimina espera artificial, mas ainda exige resposta do servidor; não acrescenta pausa fixa entre expulsões nem promete esse prazo sem teste real.
+
+Nos métodos de convite consultados do fonte de referência (`playerteam.cpp:160–185,822–847`), há controle de capacidade e duplicação, sem espera fixa de um segundo nesses trechos. Isso não comprova ausência de limite de frequência no servidor em uso. A nova temporização não modifica transporte/proteções nem inclui repetição para contornar recusas.
+
+### Validação e pontos não medidos
+
+[44 verificações simuladas](../evidencias/prototipo/testes-nicks-rapidez.json) passaram: Unicode, terminador, fallback, expulsão sem espera duplicada, confirmações de liderança/saída, preparação sem espera extra e separação entre solicitação/aceitação. Incluem fluxo simulado de dez com oito expulsões/nove convites e parada na terceira expulsão sem resposta, sem emitir a quarta ou transferir. Isso valida a decisão, não o desempenho em rede. A leitura .NET real confirmou os três nicks e a PT. Nenhum novo comando no jogo foi executado automaticamente para testar esta atualização.
+
+**Confirmado:** identificação por nick e remoção/redução das esperas configuradas, sem perder os checks cobertos. **Ainda não medido:** tempo real do novo fluxo, comportamento de múltiplos convites a 100 ms no servidor atual e escala para nove convites. O tempo humano de aceitação e a latência do servidor continuam existindo; não há promessa de duração fixa.
+
+
+## 20. Versão inicial 1.0.0 — interface compacta e erros sob demanda
+
+Por solicitação do usuário, a janela principal passou a conter somente título centralizado, dropdown de cliente e dois botões com ícones vetoriais: configuração de hotkey e início da remontagem. A moldura é nativa e a dimensão observada foi **460 × 260 pixels**. A lista é consultada ao abrir o dropdown, preservando a seleção por personagem/instância quando disponível. O botão de hotkey apresenta a combinação salva; o de início mostra `Remontando...` e bloqueia entradas concorrentes até o término.
+
+Foram removidos botões de atualizar/parar, listagem de membros, textos explicativos, progresso, status e link de registros. Fechar a janela continua solicitando cancelamento dos próximos comandos. A aplicação permanece WinForms/.NET 10 x64, sem novas dependências.
+
+`ClientApplication` conecta a interface ao mesmo coordenador/leitor nativo. Seus callbacks atualizam apenas contexto em memória. **Nenhum dos cinco arquivos de fontes/projeto do núcleo foi alterado**, conforme [comparação de integridade](../evidencias/prototipo/core-preservado-interface-inicial.json). Isso inclui algoritmo, perfil, temporizações e validações já implementadas.
+
+A política atual substitui o registro contínuo de operações da fase de investigação: `ErrorLog` não cria arquivo/pasta no construtor, prepara o conteúdo completo e publica um JSON somente quando ocorre falha. Registra timestamp com fuso, operação, mensagem, exceção/stack quando disponível e contexto pertinente. Sucesso permanece silencioso; não cria arquivo vazio ou popup. Falha de formação da PT gera erro objetivo; cancelamento por fechamento é esperado e não gera erro artificial. Os logs históricos foram preservados.
+
+Evidências: [19 verificações da interface](../evidencias/prototipo/interface-inicial-minimalista.json), [imagem inicial](../evidencias/prototipo/interface-inicial-minimalista.png), [cliente selecionado/ação azul](../evidencias/prototipo/interface-selecionado.png), [hotkey no botão](../evidencias/prototipo/interface-hotkey.png) e [44 verificações do núcleo](../evidencias/prototipo/testes-versao-inicial.json). Os testes da UI usam serviço simulado, preferências em memória e mensagens interceptadas, sem comandos no jogo; o modo normal apresenta popup nativo nas falhas. A compilação terminou sem erros/avisos.
+
+O teste real de PT cheia permanece pendente. A remoção dos componentes visuais não é uma validação adicional do transporte no jogo. A publicação e o guia atuais estão em `app/` e [USAR_PROTOTIPO.md](USAR_PROTOTIPO.md).
+
+
+## 21. Texto reduzido do dropdown
+
+Por solicitação do usuário, a apresentação de cada cliente passou a ser somente o nick, quando disponível, ou `PID <número>` se o nick estiver ausente/vazio. Foram alterados apenas a formatação de `ClientInfo.ToString`, as expectativas dos testes e a documentação; os campos de ID, PID, instância, liderança e membros continuam internos. Nenhuma lógica de remontagem foi alterada. As 44 verificações passaram, incluindo nick exato e fallback PID para nome nulo ou em branco. A publicação foi atualizada sem iniciar operações no jogo.
+
+
+## 22. Conclusão após solicitar os convites e handoff
+
+O usuário relatou a janela ocupada seguida da mensagem de nova PT não confirmada. O coordenador aguardava até 35 segundos pela formação da PT, apesar de já ter solicitado os convites. Pelo critério atualizado do usuário, a execução termina após retornar a última solicitação; não é necessário aguardar aceitação ou reunião do grupo. Retorno local não é confirmação de entrega/aceitação pelo servidor.
+
+Removidos a espera final, o resultado `Reformed/MembersPresent` e o popup associado à falta de aceitação. Preservadas as confirmações de expulsão, transferência/saída, snapshot original, verificações antes dos convites, identidade, intervalo de 100 ms e proteção contra simultaneidade. Falhas reais de execução continuam produzindo popup/log; conclusão normal permanece silenciosa.
+
+Validação: [44 verificações simuladas do núcleo](../evidencias/prototipo/testes-conclusao-convites.json) e [19 da interface](../evidencias/prototipo/interface-conclusao-convites.json), com build sem erros/avisos. O cenário sem aceitação também falha deliberadamente se houver nova leitura após o último convite, comprovando a retirada da espera. Nenhuma ação real foi disparada nesta correção. O teste com PT cheia continua pendente.
+
+O [handoff de memória](HANDOFF_MEMORIA.md) consolida perfil, código, fluxo e limitações para continuidade. A orientação geral foi extraída para `references/memoria-windows.md` da skill global, sem universalizar os offsets beta. As seções anteriores preservam o comportamento e as evidências históricos.

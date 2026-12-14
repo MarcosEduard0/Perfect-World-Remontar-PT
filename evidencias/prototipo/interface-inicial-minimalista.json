@@ -1,0 +1,53 @@
+{
+  "scope": "Interface simulada: nenhum acesso ao jogo ou comando real.",
+  "passed": 19,
+  "checks": [
+    "a\u00E7\u00E3o desabilitada sem sele\u00E7\u00E3o",
+    "janela compacta com barra nativa",
+    "bot\u00F5es iguais e lado a lado",
+    "somente t\u00EDtulo, r\u00F3tulo, dropdown e dois bot\u00F5es",
+    "sem lista, status, progresso ou link de registros",
+    "sele\u00E7\u00E3o habilita a\u00E7\u00E3o",
+    "abrir dropdown atualiza e preserva personagem",
+    "execu\u00E7\u00E3o altera texto e bloqueia controles",
+    "acionamento simult\u00E2neo n\u00E3o duplica execu\u00E7\u00E3o",
+    "sucesso n\u00E3o cria log, arquivo vazio ou popup",
+    "conclus\u00E3o restaura bot\u00E3o",
+    "falha solicita um popup nativo",
+    "log criado somente na falha e nunca vazio",
+    "erro cont\u00E9m hor\u00E1rio, opera\u00E7\u00E3o, mensagem e detalhes t\u00E9cnicos",
+    "PT n\u00E3o confirmada \u00E9 falha, sem mensagem de sucesso",
+    "fechar durante execu\u00E7\u00E3o cancela sem erro artificial",
+    "somente falhas persistidas, sem tempor\u00E1rios ou arquivos vazios",
+    "tecla persistida aparece diretamente no bot\u00E3o",
+    "fechamento sem erro n\u00E3o cria log"
+  ],
+  "initial": {
+    "title": "Remontar PT",
+    "heading": "Remontar grupo",
+    "manualButton": "Iniciar remontagem",
+    "manualEnabled": false,
+    "hotkeyButton": "Configurar hotkey",
+    "buttonsEqualSize": true,
+    "buttonsSideBySide": true,
+    "busy": false,
+    "width": 460,
+    "height": 260,
+    "configuredHotkey": null,
+    "selectedClient": null
+  },
+  "configured": {
+    "title": "Remontar PT",
+    "heading": "Remontar grupo",
+    "manualButton": "Iniciar remontagem",
+    "manualEnabled": false,
+    "hotkeyButton": "Hotkey: F8",
+    "buttonsEqualSize": true,
+    "buttonsSideBySide": true,
+    "busy": false,
+    "width": 460,
+    "height": 260,
+    "configuredHotkey": "F8",
+    "selectedClient": null
+  }
+}

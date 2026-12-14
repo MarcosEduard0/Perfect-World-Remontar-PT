@@ -1,0 +1,81 @@
+{"utc":"2026-12-14T00:21:22.0416323+00:00","event":"selected_client","data":{"Pid":624,"CreationTime":134416794462944170,"Base":5368709120,"PlayerId":382720,"LeaderId":382720,"Members":[382720,718128,667936],"WindowTitle":"The Classic PW 1.8.7"}}
+{"utc":"2026-12-14T00:21:22.1074931+00:00","event":"observation","data":{"stage":"a leitura inicial","state":{"PlayerId":382720,"LeaderId":382720,"Members":[382720,718128,667936],"HasParty":true,"IsLeader":true}}}
+{"utc":"2026-12-14T00:21:22.2931263+00:00","event":"observation","data":{"stage":"a leitura inicial","state":{"PlayerId":382720,"LeaderId":382720,"Members":[382720,718128,667936],"HasParty":true,"IsLeader":true}}}
+{"utc":"2026-12-14T00:21:22.2966309+00:00","event":"original_plan","data":{"SourceId":382720,"PartnerId":667936,"OriginalIds":[382720,718128,667936],"KickIds":[718128],"InviteIds":[718128,667936]}}
+{"utc":"2026-12-14T00:21:22.3021701+00:00","event":"request_intent","data":{"action":"Kick","target":718128}}
+{"utc":"2026-12-14T00:21:22.3038799+00:00","event":"native_request","data":{"pid":624,"action":"Kick","target":718128,"address":"0x140cfe630"}}
+{"utc":"2026-12-14T00:21:22.4287409+00:00","event":"native_return","data":{"action":"Kick","threadId":58504,"code":0,"note":"Fun\u00E7\u00E3o void; confirmar por estado."}}
+{"utc":"2026-12-14T00:21:22.4314922+00:00","event":"request_returned","data":{"action":"Kick","target":718128,"note":"Retorno local n\u00E3o confirma efeito no servidor."}}
+{"utc":"2026-12-14T00:21:22.4324883+00:00","event":"observation","data":{"stage":"a expuls\u00E3o","state":{"PlayerId":382720,"LeaderId":382720,"Members":[382720,718128,667936],"HasParty":true,"IsLeader":true}}}
+{"utc":"2026-12-14T00:21:22.6225788+00:00","event":"observation","data":{"stage":"a expuls\u00E3o","state":{"PlayerId":382720,"LeaderId":382720,"Members":[382720,667936],"HasParty":true,"IsLeader":true}}}
+{"utc":"2026-12-14T00:21:22.8104632+00:00","event":"observation","data":{"stage":"a expuls\u00E3o","state":{"PlayerId":382720,"LeaderId":382720,"Members":[382720,667936],"HasParty":true,"IsLeader":true}}}
+{"utc":"2026-12-14T00:21:22.8123705+00:00","event":"request_intent","data":{"action":"Transfer","target":667936}}
+{"utc":"2026-12-14T00:21:22.8126474+00:00","event":"native_request","data":{"pid":624,"action":"Transfer","target":667936,"address":"0x140cfe430"}}
+{"utc":"2026-12-14T00:21:22.9289479+00:00","event":"native_return","data":{"action":"Transfer","threadId":33632,"code":0,"note":"Fun\u00E7\u00E3o void; confirmar por estado."}}
+{"utc":"2026-12-14T00:21:22.9291296+00:00","event":"request_returned","data":{"action":"Transfer","target":667936,"note":"Retorno local n\u00E3o confirma efeito no servidor."}}
+{"utc":"2026-12-14T00:21:22.9292066+00:00","event":"observation","data":{"stage":"a transfer\u00EAncia de lideran\u00E7a","state":{"PlayerId":382720,"LeaderId":382720,"Members":[382720,667936],"HasParty":true,"IsLeader":true}}}
+{"utc":"2026-12-14T00:21:23.1249114+00:00","event":"observation","data":{"stage":"a transfer\u00EAncia de lideran\u00E7a","state":{"PlayerId":382720,"LeaderId":667936,"Members":[382720,667936],"HasParty":true,"IsLeader":false}}}
+{"utc":"2026-12-14T00:21:23.312204+00:00","event":"observation","data":{"stage":"a transfer\u00EAncia de lideran\u00E7a","state":{"PlayerId":382720,"LeaderId":667936,"Members":[382720,667936],"HasParty":true,"IsLeader":false}}}
+{"utc":"2026-12-14T00:21:23.3126184+00:00","event":"request_intent","data":{"action":"Leave","target":0}}
+{"utc":"2026-12-14T00:21:23.3127965+00:00","event":"native_request","data":{"pid":624,"action":"Leave","target":0,"address":"0x140cfe690"}}
+{"utc":"2026-12-14T00:21:23.4310261+00:00","event":"native_return","data":{"action":"Leave","threadId":63640,"code":0,"note":"Fun\u00E7\u00E3o void; confirmar por estado."}}
+{"utc":"2026-12-14T00:21:23.4311782+00:00","event":"request_returned","data":{"action":"Leave","target":0,"note":"Retorno local n\u00E3o confirma efeito no servidor."}}
+{"utc":"2026-12-14T00:21:23.4312439+00:00","event":"observation","data":{"stage":"a sa\u00EDda da PT","state":{"PlayerId":382720,"LeaderId":667936,"Members":[382720,667936],"HasParty":true,"IsLeader":false}}}
+{"utc":"2026-12-14T00:21:23.6238383+00:00","event":"observation","data":{"stage":"a sa\u00EDda da PT","state":{"PlayerId":382720,"LeaderId":null,"Members":[],"HasParty":false,"IsLeader":false}}}
+{"utc":"2026-12-14T00:21:23.811436+00:00","event":"observation","data":{"stage":"a sa\u00EDda da PT","state":{"PlayerId":382720,"LeaderId":null,"Members":[],"HasParty":false,"IsLeader":false}}}
+{"utc":"2026-12-14T00:21:23.8118302+00:00","event":"observation","data":{"stage":"a leitura antes do convite","state":{"PlayerId":382720,"LeaderId":null,"Members":[],"HasParty":false,"IsLeader":false}}}
+{"utc":"2026-12-14T00:21:23.9993124+00:00","event":"observation","data":{"stage":"a leitura antes do convite","state":{"PlayerId":382720,"LeaderId":null,"Members":[],"HasParty":false,"IsLeader":false}}}
+{"utc":"2026-12-14T00:21:24.0005018+00:00","event":"request_intent","data":{"action":"Invite","target":718128}}
+{"utc":"2026-12-14T00:21:24.0006362+00:00","event":"native_request","data":{"pid":624,"action":"Invite","target":718128,"address":"0x140cfe5c0"}}
+{"utc":"2026-12-14T00:21:24.119251+00:00","event":"native_return","data":{"action":"Invite","threadId":79696,"code":0,"note":"Fun\u00E7\u00E3o void; confirmar por estado."}}
+{"utc":"2026-12-14T00:21:24.1193535+00:00","event":"request_returned","data":{"action":"Invite","target":718128,"note":"Retorno local n\u00E3o confirma efeito no servidor."}}
+{"utc":"2026-12-14T00:21:25.1234649+00:00","event":"observation","data":{"stage":"a leitura antes do convite","state":{"PlayerId":382720,"LeaderId":null,"Members":[],"HasParty":false,"IsLeader":false}}}
+{"utc":"2026-12-14T00:21:25.3114263+00:00","event":"observation","data":{"stage":"a leitura antes do convite","state":{"PlayerId":382720,"LeaderId":null,"Members":[],"HasParty":false,"IsLeader":false}}}
+{"utc":"2026-12-14T00:21:25.3125133+00:00","event":"request_intent","data":{"action":"Invite","target":667936}}
+{"utc":"2026-12-14T00:21:25.312746+00:00","event":"native_request","data":{"pid":624,"action":"Invite","target":667936,"address":"0x140cfe5c0"}}
+{"utc":"2026-12-14T00:21:25.4331357+00:00","event":"native_return","data":{"action":"Invite","threadId":28892,"code":0,"note":"Fun\u00E7\u00E3o void; confirmar por estado."}}
+{"utc":"2026-12-14T00:21:25.4332549+00:00","event":"request_returned","data":{"action":"Invite","target":667936,"note":"Retorno local n\u00E3o confirma efeito no servidor."}}
+{"utc":"2026-12-14T00:21:25.4333515+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":null,"Members":[],"HasParty":false,"IsLeader":false}}}
+{"utc":"2026-12-14T00:21:25.6255203+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":null,"Members":[],"HasParty":false,"IsLeader":false}}}
+{"utc":"2026-12-14T00:21:25.8124713+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":null,"Members":[],"HasParty":false,"IsLeader":false}}}
+{"utc":"2026-12-14T00:21:26.0004345+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":null,"Members":[],"HasParty":false,"IsLeader":false}}}
+{"utc":"2026-12-14T00:21:26.187789+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":null,"Members":[],"HasParty":false,"IsLeader":false}}}
+{"utc":"2026-12-14T00:21:26.3757806+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":null,"Members":[],"HasParty":false,"IsLeader":false}}}
+{"utc":"2026-12-14T00:21:26.56375+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":null,"Members":[],"HasParty":false,"IsLeader":false}}}
+{"utc":"2026-12-14T00:21:26.7505053+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":null,"Members":[],"HasParty":false,"IsLeader":false}}}
+{"utc":"2026-12-14T00:21:26.9379229+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":null,"Members":[],"HasParty":false,"IsLeader":false}}}
+{"utc":"2026-12-14T00:21:27.1246585+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":null,"Members":[],"HasParty":false,"IsLeader":false}}}
+{"utc":"2026-12-14T00:21:27.3112051+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":null,"Members":[],"HasParty":false,"IsLeader":false}}}
+{"utc":"2026-12-14T00:21:27.4995767+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":null,"Members":[],"HasParty":false,"IsLeader":false}}}
+{"utc":"2026-12-14T00:21:27.6858924+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":null,"Members":[],"HasParty":false,"IsLeader":false}}}
+{"utc":"2026-12-14T00:21:27.8735208+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":null,"Members":[],"HasParty":false,"IsLeader":false}}}
+{"utc":"2026-12-14T00:21:28.0595797+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":null,"Members":[],"HasParty":false,"IsLeader":false}}}
+{"utc":"2026-12-14T00:21:28.2468949+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":null,"Members":[],"HasParty":false,"IsLeader":false}}}
+{"utc":"2026-12-14T00:21:28.4355598+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":null,"Members":[],"HasParty":false,"IsLeader":false}}}
+{"utc":"2026-12-14T00:21:28.6239998+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":null,"Members":[],"HasParty":false,"IsLeader":false}}}
+{"utc":"2026-12-14T00:21:28.811504+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":382720,"Members":[382720],"HasParty":true,"IsLeader":true}}}
+{"utc":"2026-12-14T00:21:28.9978274+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":382720,"Members":[382720],"HasParty":true,"IsLeader":true}}}
+{"utc":"2026-12-14T00:21:29.1855424+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":382720,"Members":[382720],"HasParty":true,"IsLeader":true}}}
+{"utc":"2026-12-14T00:21:29.3738801+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":382720,"Members":[382720,667936],"HasParty":true,"IsLeader":true}}}
+{"utc":"2026-12-14T00:21:29.561212+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":382720,"Members":[382720,667936],"HasParty":true,"IsLeader":true}}}
+{"utc":"2026-12-14T00:21:29.7480498+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":382720,"Members":[382720,667936],"HasParty":true,"IsLeader":true}}}
+{"utc":"2026-12-14T00:21:29.9359097+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":382720,"Members":[382720,667936],"HasParty":true,"IsLeader":true}}}
+{"utc":"2026-12-14T00:21:30.1247229+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":382720,"Members":[382720,667936],"HasParty":true,"IsLeader":true}}}
+{"utc":"2026-12-14T00:21:30.3126272+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":382720,"Members":[382720,667936],"HasParty":true,"IsLeader":true}}}
+{"utc":"2026-12-14T00:21:30.4993079+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":382720,"Members":[382720,667936],"HasParty":true,"IsLeader":true}}}
+{"utc":"2026-12-14T00:21:30.6870104+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":382720,"Members":[382720,667936],"HasParty":true,"IsLeader":true}}}
+{"utc":"2026-12-14T00:21:30.8735401+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":382720,"Members":[382720,667936],"HasParty":true,"IsLeader":true}}}
+{"utc":"2026-12-14T00:21:31.0621832+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":382720,"Members":[382720,667936],"HasParty":true,"IsLeader":true}}}
+{"utc":"2026-12-14T00:21:31.2510113+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":382720,"Members":[382720,667936],"HasParty":true,"IsLeader":true}}}
+{"utc":"2026-12-14T00:21:31.4379218+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":382720,"Members":[382720,667936],"HasParty":true,"IsLeader":true}}}
+{"utc":"2026-12-14T00:21:31.6266016+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":382720,"Members":[382720,667936],"HasParty":true,"IsLeader":true}}}
+{"utc":"2026-12-14T00:21:31.8146191+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":382720,"Members":[382720,667936],"HasParty":true,"IsLeader":true}}}
+{"utc":"2026-12-14T00:21:32.0014786+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":382720,"Members":[382720,667936],"HasParty":true,"IsLeader":true}}}
+{"utc":"2026-12-14T00:21:32.1936687+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":382720,"Members":[382720,667936],"HasParty":true,"IsLeader":true}}}
+{"utc":"2026-12-14T00:21:32.3824036+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":382720,"Members":[382720,667936],"HasParty":true,"IsLeader":true}}}
+{"utc":"2026-12-14T00:21:32.5709409+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":382720,"Members":[382720,667936],"HasParty":true,"IsLeader":true}}}
+{"utc":"2026-12-14T00:21:32.7586047+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":382720,"Members":[382720,667936],"HasParty":true,"IsLeader":true}}}
+{"utc":"2026-12-14T00:21:32.9465938+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":382720,"Members":[382720,667936,718128],"HasParty":true,"IsLeader":true}}}
+{"utc":"2026-12-14T00:21:33.1341366+00:00","event":"observation","data":{"stage":"a nova PT","state":{"PlayerId":382720,"LeaderId":382720,"Members":[382720,667936,718128],"HasParty":true,"IsLeader":true}}}
+{"utc":"2026-12-14T00:21:33.1345197+00:00","event":"new_party_confirmed","data":{"invited":[718128,667936],"state":{"PlayerId":382720,"LeaderId":382720,"Members":[382720,667936,718128],"HasParty":true,"IsLeader":true}}}
+{"utc":"2026-12-14T00:21:33.1385998+00:00","event":"completed","data":{"Reformed":true,"InvitationsRequested":2,"MembersPresent":3}}

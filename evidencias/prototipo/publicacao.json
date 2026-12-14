@@ -1,22 +1,23 @@
 {
-  "published_utc": "2026-12-14T00:17:28.689162+00:00",
+  "published_utc": "2026-12-14T02:10:17.293281+00:00",
+  "version": "1.0.0",
+  "revision": "conclusão após solicitar convites, sem aguardar aceitação; handoff e skill de memória",
   "target": "net10.0-windows win-x64, framework-dependent",
-  "game_profile_sha256": "64aa608360362ec6db58d03fb35c4ef78ced4d61b4c11c5a046d17ba55373558",
   "files": [
     {
       "name": "LEIA-ME.txt",
-      "bytes": 892,
-      "sha256": "985bfa53d6e4f9a2cdaad1b3aad12885dfdf58305aeacf22638bccb953ff9a43"
+      "bytes": 1370,
+      "sha256": "756576ad3f77de63cbf4e7d7ce95df054df374155b88f7347ab926a7f29423b8"
     },
     {
       "name": "RemontarPT.Core.dll",
       "bytes": 46592,
-      "sha256": "781be8a40fb97c9947117b3f111542bd4d13caf643f4ace99333d98d8b6dc24f"
+      "sha256": "847e2612537c691206a6ec18ffe47390c5240d2c201c60f7845b99bf9b420c3d"
     },
     {
       "name": "RemontarPT.Core.pdb",
-      "bytes": 16496,
-      "sha256": "db729ef0766b604b83d3259de5d3cdda52826e4ff3d8a8c531ab1735b7e7ef21"
+      "bytes": 17572,
+      "sha256": "847c73b7828e741820045db4c9de5df5c39a1a6e5231f0bbe1715f9216931404"
     },
     {
       "name": "RemontarPT.deps.json",
@@ -25,18 +26,18 @@
     },
     {
       "name": "RemontarPT.dll",
-      "bytes": 37376,
-      "sha256": "c371c0d3df9b9ebae93867288973199f8adc41fa5aa6057e2161c23c6fff47df"
+      "bytes": 57856,
+      "sha256": "f72a1cc978953eafccef2667682ee85e74ee768f59ed0c37089114193aab272a"
     },
     {
       "name": "RemontarPT.exe",
       "bytes": 162304,
-      "sha256": "c64fda5ece80606485ab630c1b359d581419907bb0f7a55593ac16486606d8c7"
+      "sha256": "9e365f732c696706ea3c2c87e2162413add5b781fdf40e081baf85c054f83daf"
     },
     {
       "name": "RemontarPT.pdb",
-      "bytes": 18460,
-      "sha256": "ae18edbb1ced26fe4c77fd4190dc17404ef318900cf65eecc74c233913604051"
+      "bytes": 23200,
+      "sha256": "cc8d341fd8fd5a6a368a66dcee6dfce75efb53fcb56ddd394c648450425c6ae7"
     },
     {
       "name": "RemontarPT.runtimeconfig.json",
@@ -45,9 +46,11 @@
     }
   ],
   "validation": {
-    "simulated_checks": 25,
-    "real_read_only_probe": true,
-    "hotkey_registration_conflict_release": true,
-    "automatic_game_actions_in_dotnet_verification": false
+    "core_checks": 44,
+    "interface_checks": 19,
+    "finish_after_invitation_requests": true,
+    "wait_for_acceptance": false,
+    "game_actions_during_this_update": false,
+    "published_interface_checks": 19
   }
 }

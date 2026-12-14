@@ -4,11 +4,11 @@ namespace RemontarPT.Core;
 
 public sealed class RemountEngine(IGameClient client, Action<string, object?> log,
     IProgress<RunProgress>? progress = null, TimeSpan? stageTimeout = null,
-    TimeSpan? joinTimeout = null, TimeSpan? interval = null)
+    TimeSpan? interval = null, TimeSpan? inviteInterval = null)
 {
     private readonly TimeSpan _stage = stageTimeout ?? TimeSpan.FromSeconds(12);
-    private readonly TimeSpan _join = joinTimeout ?? TimeSpan.FromSeconds(35);
-    private readonly TimeSpan _poll = interval ?? TimeSpan.FromMilliseconds(180);
+    private readonly TimeSpan _poll = interval ?? TimeSpan.FromMilliseconds(40);
+    private readonly TimeSpan _inviteInterval = inviteInterval ?? TimeSpan.FromMilliseconds(100);
     private RemountPlan? _plan;
     private int _done;
     private int _total;
@@ -25,7 +25,7 @@ public sealed class RemountEngine(IGameClient client, Action<string, object?> lo
     }
 
     private async Task<PartySnapshot?> WaitAsync(Func<PartySnapshot, bool> predicate, string stage,
-        TimeSpan timeout, CancellationToken cancellation, bool optional = false)
+        TimeSpan timeout, CancellationToken cancellation, int confirmations = 2)
     {
         var watch = Stopwatch.StartNew();
         var consecutive = 0;
@@ -37,7 +37,7 @@ public sealed class RemountEngine(IGameClient client, Action<string, object?> lo
                 var state = Read();
                 log("observation", new { stage, state });
                 consecutive = predicate(state) ? consecutive + 1 : 0;
-                if (consecutive >= 2) return state;
+                if (consecutive >= confirmations) return state;
             }
             catch (SnapshotPendingException ex)
             {
@@ -46,7 +46,6 @@ public sealed class RemountEngine(IGameClient client, Action<string, object?> lo
             }
             await Task.Delay(_poll, cancellation);
         }
-        if (optional) return null;
         throw new OperationUncertainException($"Não foi possível confirmar {stage}. Confira o grupo no jogo antes de tentar novamente.");
     }
 
@@ -72,7 +71,8 @@ public sealed class RemountEngine(IGameClient client, Action<string, object?> lo
     {
         if (Interlocked.CompareExchange(ref _started, 1, 0) != 0)
             throw new InvalidOperationException("Esta operação já foi iniciada.");
-        var initial = await WaitAsync(_ => true, "a leitura inicial", _stage, cancellation)
+        var runClock = Stopwatch.StartNew();
+        var initial = await WaitAsync(_ => true, "a leitura inicial", _stage, cancellation, confirmations: 1)
             ?? throw new InvalidOperationException("Leitura indisponível.");
         _plan = RemountPlan.Create(initial);
         _total = _plan.KickIds.Length + 2 + _plan.InviteIds.Length;
@@ -85,7 +85,9 @@ public sealed class RemountEngine(IGameClient client, Action<string, object?> lo
             Require(PartyEquals(Read(), remaining, _plan.SourceId), "O grupo mudou antes da expulsão. Operação interrompida.");
             Send(GameAction.Kick, id, $"Expulsando integrante {id}…", cancellation);
             remaining.Remove(id);
-            await WaitAsync(s => PartyEquals(s, remaining, _plan.SourceId), "a expulsão", _stage, cancellation);
+            // Read() já valida estabilidade de campos/slots. O conjunto restante
+            // exato confirma a remoção; a próxima ação ainda exige nova leitura.
+            await WaitAsync(s => PartyEquals(s, remaining, _plan.SourceId), "a expulsão", _stage, cancellation, confirmations: 1);
         }
         Require(remaining.SetEquals([_plan.SourceId, _plan.PartnerId]), "Não foi possível manter líder e parceiro.");
         Require(PartyEquals(Read(), remaining, _plan.SourceId), "O grupo mudou antes da transferência.");
@@ -97,7 +99,7 @@ public sealed class RemountEngine(IGameClient client, Action<string, object?> lo
         var invited = new HashSet<uint>();
         foreach (var id in _plan.InviteIds)
         {
-            var state = await WaitAsync(s => true, "a leitura antes do convite", _stage, cancellation)
+            var state = await WaitAsync(s => true, "a leitura antes do convite", _stage, cancellation, confirmations: 1)
                 ?? throw new InvalidOperationException("Leitura indisponível.");
             var allowed = invited.Append(_plan.SourceId).ToHashSet();
             Require(!state.HasParty || state.LeaderId == _plan.SourceId && state.Members.All(allowed.Contains),
@@ -105,14 +107,10 @@ public sealed class RemountEngine(IGameClient client, Action<string, object?> lo
             if (state.Members.Contains(id)) continue;
             Send(GameAction.Invite, id, $"Solicitando convite para {id}…", cancellation);
             invited.Add(id);
-            if (id != _plan.InviteIds[^1]) await Task.Delay(TimeSpan.FromSeconds(1), cancellation);
+            if (id != _plan.InviteIds[^1]) await Task.Delay(_inviteInterval, cancellation);
         }
-        Report("Convites solicitados. Aguardando os integrantes aceitarem no jogo…");
-        var joined = await WaitAsync(s => PartyEquals(s, _plan.OriginalIds, _plan.SourceId),
-            "a nova PT", _join, cancellation, optional: true);
-        var present = joined?.Members.Length ?? 0;
-        log(joined is null ? "invites_pending" : "new_party_confirmed", new { invited = invited.ToArray(), state = joined });
-        Report(joined is null ? "Convites solicitados; a nova PT ainda não foi confirmada por completo." : "Nova PT confirmada com todos os integrantes originais.");
-        return new(joined is not null, invited.Count, present);
+        log("all_invites_requested", new { invited = invited.ToArray(), elapsedMilliseconds = runClock.ElapsedMilliseconds });
+        Report($"{invited.Count} convite(s) solicitado(s). Operação concluída.");
+        return new(invited.Count);
     }
 }
