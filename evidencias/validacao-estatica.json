@@ -1,0 +1,115 @@
+{
+  "checked_utc": "2026-12-14T00:17:37.366285+00:00",
+  "scope": "Validação de arquivos estáticos; não comprova comportamento operacional.",
+  "checks": [
+    {
+      "check": "original_preservado:Bot onmyown.exe",
+      "passed": true,
+      "sha256": "2cfb11844bde53050565c7c5009d1c92016a80ddb46c0b65d45ebdc8b7c81626",
+      "bytes": 674304
+    },
+    {
+      "check": "original_preservado:elementclient_64_beta.exe",
+      "passed": true,
+      "sha256": "64aa608360362ec6db58d03fb35c4ef78ced4d61b4c11c5a046d17ba55373558",
+      "bytes": 30616528
+    },
+    {
+      "check": "comparacao_nove_secoes",
+      "passed": true,
+      "note": "Conferência do registro; igualdade de seções não prova identidade integral."
+    },
+    {
+      "check": "exportacao:ghidra",
+      "passed": true,
+      "targets": 55,
+      "functions": 55
+    },
+    {
+      "check": "exportacao:ghidra-comandos",
+      "passed": true,
+      "targets": 11,
+      "functions": 11
+    },
+    {
+      "check": "exportacao:ghidra-transporte",
+      "passed": true,
+      "targets": 5,
+      "functions": 5
+    },
+    {
+      "check": "exportacao:ghidra-transporte-complemento",
+      "passed": true,
+      "targets": 7,
+      "functions": 7
+    },
+    {
+      "check": "72_funcoes_distintas",
+      "passed": true
+    },
+    {
+      "check": "extracoes_il_auxiliares",
+      "passed": true,
+      "methods": 26
+    },
+    {
+      "check": "il_principal_remontarPT",
+      "passed": true
+    },
+    {
+      "check": "log:analise-pt-beta.log",
+      "passed": true
+    },
+    {
+      "check": "log:analise-comandos.log",
+      "passed": true
+    },
+    {
+      "check": "log:analise-transporte.log",
+      "passed": true
+    },
+    {
+      "check": "log:analise-transporte-complemento.log",
+      "passed": true
+    },
+    {
+      "check": "destino_bot_cruzado_com_rtti_beta",
+      "passed": true
+    },
+    {
+      "check": "correlacao_quatro_comandos",
+      "passed": true
+    },
+    {
+      "check": "fontes_de_referencia_preservados",
+      "passed": true
+    },
+    {
+      "check": "links:AGENTS.md",
+      "passed": true,
+      "missing": []
+    },
+    {
+      "check": "links:README.md",
+      "passed": true,
+      "missing": []
+    },
+    {
+      "check": "links:docs/ANALISE_REMONTAR_PT.md",
+      "passed": true,
+      "missing": []
+    },
+    {
+      "check": "links:docs/USAR_PROTOTIPO.md",
+      "passed": true,
+      "missing": []
+    }
+  ],
+  "decompiler_warning_counts": {
+    "ghidra": 45,
+    "ghidra-comandos": 2,
+    "ghidra-transporte": 3,
+    "ghidra-transporte-complemento": 5
+  },
+  "passed": true
+}

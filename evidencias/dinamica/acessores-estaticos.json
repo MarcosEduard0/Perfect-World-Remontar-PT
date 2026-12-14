@@ -1,0 +1,126 @@
+{
+  "scope": "Desmontagem est\u00e1tica limitada de alvos referenciados; n\u00e3o cria fun\u00e7\u00f5es nem chama c\u00f3digo no processo.",
+  "capstone_version": "5.0.7",
+  "accessors": [
+    {
+      "va": "0x1403a2e50",
+      "rva": "0x3a2e50",
+      "instructions": [
+        {
+          "va": "0x1403a2e50",
+          "bytes": "488b05219f8401",
+          "mnemonic": "mov",
+          "operands": "rax, qword ptr [rip + 0x1849f21]"
+        },
+        {
+          "va": "0x1403a2e57",
+          "bytes": "c3",
+          "mnemonic": "ret",
+          "operands": ""
+        }
+      ]
+    },
+    {
+      "va": "0x1403a2e60",
+      "rva": "0x3a2e60",
+      "instructions": [
+        {
+          "va": "0x1403a2e60",
+          "bytes": "4883ec28",
+          "mnemonic": "sub",
+          "operands": "rsp, 0x28"
+        },
+        {
+          "va": "0x1403a2e64",
+          "bytes": "e8e7ffffff",
+          "mnemonic": "call",
+          "operands": "0x1403a2e50"
+        },
+        {
+          "va": "0x1403a2e69",
+          "bytes": "488b4038",
+          "mnemonic": "mov",
+          "operands": "rax, qword ptr [rax + 0x38]"
+        },
+        {
+          "va": "0x1403a2e6d",
+          "bytes": "4883c428",
+          "mnemonic": "add",
+          "operands": "rsp, 0x28"
+        },
+        {
+          "va": "0x1403a2e71",
+          "bytes": "c3",
+          "mnemonic": "ret",
+          "operands": ""
+        }
+      ]
+    },
+    {
+      "va": "0x1403a2ed0",
+      "rva": "0x3a2ed0",
+      "instructions": [
+        {
+          "va": "0x1403a2ed0",
+          "bytes": "4883ec28",
+          "mnemonic": "sub",
+          "operands": "rsp, 0x28"
+        },
+        {
+          "va": "0x1403a2ed4",
+          "bytes": "e887ffffff",
+          "mnemonic": "call",
+          "operands": "0x1403a2e60"
+        },
+        {
+          "va": "0x1403a2ed9",
+          "bytes": "488b4078",
+          "mnemonic": "mov",
+          "operands": "rax, qword ptr [rax + 0x78]"
+        },
+        {
+          "va": "0x1403a2edd",
+          "bytes": "4883c428",
+          "mnemonic": "add",
+          "operands": "rsp, 0x28"
+        },
+        {
+          "va": "0x1403a2ee1",
+          "bytes": "c3",
+          "mnemonic": "ret",
+          "operands": ""
+        }
+      ]
+    },
+    {
+      "va": "0x140ac47b0",
+      "rva": "0xac47b0",
+      "instructions": [
+        {
+          "va": "0x140ac47b0",
+          "bytes": "488b81280e0000",
+          "mnemonic": "mov",
+          "operands": "rax, qword ptr [rcx + 0xe28]"
+        },
+        {
+          "va": "0x140ac47b7",
+          "bytes": "4885c0",
+          "mnemonic": "test",
+          "operands": "rax, rax"
+        },
+        {
+          "va": "0x140ac47ba",
+          "bytes": "0f84a0e0ffff",
+          "mnemonic": "je",
+          "operands": "0x140ac2860"
+        },
+        {
+          "va": "0x140ac47c0",
+          "bytes": "c3",
+          "mnemonic": "ret",
+          "operands": ""
+        }
+      ]
+    }
+  ]
+}

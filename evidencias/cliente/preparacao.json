@@ -1,0 +1,915 @@
+{
+  "anchors": {
+    "0x141427df8": "Invite",
+    "0x141436870": "Kick",
+    "0x1414e5cf8": "GroupLeave",
+    "0x1414e5d18": "MakeLeader",
+    "0x1414e6020": "CDlgTeamMain::OnCommandGTTalk, GTWaiting open",
+    "0x1414e6050": "CDlgTeamMain::ProcessGTEnter, GTWaiting cleared",
+    "0x1414e6540": "CDlgTeamStateHint::OnTick, wrong index, icon size %d, ownSize %d",
+    "0x14156c688": "CECTeamMan::OnMsgHstJoinTeam",
+    "0x14156c700": "CECHostPlayer::OnMsgHstTeamInvite, host = %d, id = %d",
+    "0x14156f470": "CECHostPlayer::TeamInvite: reason = 3, id = %d",
+    "0x14156f4a0": "CECHostPlayer::TeamInvite: reason = 4, id = %d",
+    "0x14157fab8": "TeamInviteOrAskJoin, host = %d, id = %d",
+    "0x14157fae0": "TeamInviteOrAskJoin, target has a team",
+    "0x14157fb08": "TeamInviteOrAskJoin, target has no team",
+    "0x14157fb30": "TeamInviteOrAskJoin, host dont know wether target is in a team",
+    "0x1415b64a8": "c2s_SendCmdTeamInvite, host = %d, id = %d",
+    "0x1415bd850": "CECTeam::UpdateTeamData,find current menbers. m_aMembers.GetSize():%d",
+    "0x1415bd8a0": "CECTeam::UpdateMemberInfo by GetPlayerBriefInfo,for cid = %d,profession = %d,gender = %d",
+    "0x1415bd900": "CECTeam::UpdateMemberOrderInfo(), there is wrong data , count = %d",
+    "0x1415bd950": "CECTeam::UpdateMemberOrderInfo(), there is wrong data ,data count = %d,member data = %d",
+    "0x1415bda78": "CECTeamIconHandler::OnLoad(): Failed to open sprite file <%s>.",
+    "0x1415bdb60": "CECTeamMan::CreateTeam",
+    "0x141b5a868": ".?AVCECTeamIconHandler@@",
+    "0x141b753e0": ".?AVCDlgTeamContext@@",
+    "0x141b75410": ".?AVCECSecondConfirm@?6??OnCommand_GroupLeave@CDlgTeamContext@@QEAAXPEBD@Z@",
+    "0x141b75470": ".?AVCECSecondConfirm@?4??OnCommand_MakeLeader@CDlgTeamContext@@QEAAXPEBD@Z@",
+    "0x141b754d0": ".?AVCECSecondConfirm@?4??OnCommand_Kick@CDlgTeamContext@@QEAAXPEBD@Z@",
+    "0x141b75528": ".?AVCDlgTeamMate@@",
+    "0x141b75550": ".?AVCDlgTeamMain@@",
+    "0x141b75578": ".?AVCDlgTeamStateHint@@",
+    "0x141b7bfb8": ".?AVArenaTeamInviteSuccessData@GNET@@",
+    "0x141b8aec8": ".?AVArenaTeamInviteRequest@GNET@@",
+    "0x141b8af00": ".?AVArenaTeamInvite@GNET@@",
+    "0x141b8c240": ".?AVCECTeam@@",
+    "0x141b8c260": ".?AVCECTeamMember@@",
+    "0x141b8c288": ".?AV?$APtrArray@PEAVCECTeamMember@@@@",
+    "0x141b8c2c0": ".?AVCECTeamMan@@"
+  },
+  "vtables": [
+    {
+      "class": ".?AVCDlgTeamContext@@",
+      "vtable": "0x1414e5ba8",
+      "functions": [
+        "0x1403a2e40",
+        "0x14076fef0",
+        "0x1411722c0",
+        "0x14115eb80",
+        "0x1411601c0",
+        "0x141172880",
+        "0x141172c40",
+        "0x140776d90",
+        "0x141162a10",
+        "0x1403a3730",
+        "0x1411604d0",
+        "0x141159140",
+        "0x141159ef0",
+        "0x14115b730",
+        "0x1411602b0",
+        "0x14115ab00",
+        "0x1411601b0",
+        "0x1402e3b20",
+        "0x141164010",
+        "0x14115bdf0",
+        "0x14076fdf0",
+        "0x141162820",
+        "0x141159820",
+        "0x14115dcb0",
+        "0x1403a3690",
+        "0x1402e4240",
+        "0x140776b50",
+        "0x140776ad0",
+        "0x140776a60",
+        "0x1402e3a10",
+        "0x1403a3620",
+        "0x1403a31b0"
+      ]
+    },
+    {
+      "class": ".?AVCDlgTeamMate@@",
+      "vtable": "0x1414e6250",
+      "functions": [
+        "0x140773800",
+        "0x1407737f0",
+        "0x1411722c0",
+        "0x14115eb80",
+        "0x1411601c0",
+        "0x141172880",
+        "0x141172c40",
+        "0x140776d90",
+        "0x141162a10",
+        "0x1403a3730",
+        "0x1411604d0",
+        "0x141159140",
+        "0x141159ef0",
+        "0x14115b730",
+        "0x1411602b0",
+        "0x14115ab00",
+        "0x1411601b0",
+        "0x1402e3b20",
+        "0x141164010",
+        "0x14115bdf0",
+        "0x1407734a0",
+        "0x141162820",
+        "0x141159820",
+        "0x14115dcb0",
+        "0x1403a3690",
+        "0x1402e4240",
+        "0x140773ce0",
+        "0x140776ad0",
+        "0x140776a60",
+        "0x140773540",
+        "0x1403a3620",
+        "0x1403a31b0"
+      ]
+    },
+    {
+      "class": ".?AVCDlgTeamMain@@",
+      "vtable": "0x1414e5ed8",
+      "functions": [
+        "0x1403a2e40",
+        "0x1407718a0",
+        "0x1411722c0",
+        "0x14115eb80",
+        "0x1411601c0",
+        "0x141172880",
+        "0x141172c40",
+        "0x140776d90",
+        "0x141162a10",
+        "0x1403a3730",
+        "0x1411604d0",
+        "0x141159140",
+        "0x141159ef0",
+        "0x14115b730",
+        "0x1411602b0",
+        "0x14115ab00",
+        "0x1411601b0",
+        "0x1402e3b20",
+        "0x141164010",
+        "0x14115bdf0",
+        "0x140771720",
+        "0x141162820",
+        "0x141159820",
+        "0x14115dcb0",
+        "0x140771ae0",
+        "0x1402e4240",
+        "0x1407720f0",
+        "0x1407720e0",
+        "0x140776a60",
+        "0x1402e3a10",
+        "0x1403a3620",
+        "0x1403a31b0"
+      ]
+    },
+    {
+      "class": ".?AVCECTeam@@",
+      "vtable": "0x1415bd840",
+      "functions": [
+        "0x140d4f1b0"
+      ]
+    },
+    {
+      "class": ".?AVCECTeamMember@@",
+      "vtable": "0x1415bd820",
+      "functions": [
+        "0x140d4f1f0"
+      ]
+    },
+    {
+      "class": ".?AVCECTeamMan@@",
+      "vtable": "0x1415bdb58",
+      "functions": [
+        "0x140d509c0"
+      ]
+    }
+  ],
+  "reasons": [
+    {
+      "candidate": "0x140012903",
+      "entry": "0x140012880",
+      "end": "0x1400129d7",
+      "unwind": "0x1417ca7f4",
+      "reason": "RIP LEA -> Invite"
+    },
+    {
+      "candidate": "0x14001c9d9",
+      "entry": "0x14001c8c0",
+      "end": "0x14001ca62",
+      "unwind": "0x1417dbdd0",
+      "reason": "RIP LEA -> Kick"
+    },
+    {
+      "candidate": "0x14002b153",
+      "entry": "0x14002b0d0",
+      "end": "0x14002b308",
+      "unwind": "0x1417f003c",
+      "reason": "RIP LEA -> Invite"
+    },
+    {
+      "candidate": "0x140038973",
+      "entry": "0x1400388f0",
+      "end": "0x140038d35",
+      "unwind": "0x141809e00",
+      "reason": "RIP LEA -> Invite"
+    },
+    {
+      "candidate": "0x14008e7a8",
+      "entry": "0x14008e720",
+      "end": "0x14008ea87",
+      "unwind": "0x1418a9a90",
+      "reason": "RIP LEA -> GroupLeave"
+    },
+    {
+      "candidate": "0x14008e882",
+      "entry": "0x14008e720",
+      "end": "0x14008ea87",
+      "unwind": "0x1418a9a90",
+      "reason": "RIP LEA -> MakeLeader"
+    },
+    {
+      "candidate": "0x14008e8cd",
+      "entry": "0x14008e720",
+      "end": "0x14008ea87",
+      "unwind": "0x1418a9a90",
+      "reason": "RIP LEA -> Kick"
+    },
+    {
+      "candidate": "0x1403cc272",
+      "entry": "0x1403cc150",
+      "end": "0x1403cc2c0",
+      "unwind": "0x1417dabd0",
+      "reason": "RIP LEA -> Kick"
+    },
+    {
+      "candidate": "0x1404aa3a7",
+      "entry": "0x1404aa290",
+      "end": "0x1404aa47b",
+      "unwind": "0x141808ba0",
+      "reason": "RIP LEA -> Invite"
+    },
+    {
+      "candidate": "0x1404aa3fb",
+      "entry": "0x1404aa290",
+      "end": "0x1404aa47b",
+      "unwind": "0x141808ba0",
+      "reason": "RIP LEA -> Invite"
+    },
+    {
+      "candidate": "0x1404ac7cc",
+      "entry": "0x1404ac620",
+      "end": "0x1404ac97f",
+      "unwind": "0x14180910c",
+      "reason": "RIP LEA -> Invite"
+    },
+    {
+      "candidate": "0x1407719c0",
+      "entry": "0x140771979",
+      "end": "0x140771a19",
+      "unwind": "0x1418a9cdc",
+      "reason": "RIP LEA -> CDlgTeamMain::OnCommandGTTalk, GTWaiting open"
+    },
+    {
+      "candidate": "0x1407724d4",
+      "entry": "0x1407724c0",
+      "end": "0x14077250d",
+      "unwind": "0x1418a9e5c",
+      "reason": "RIP LEA -> CDlgTeamMain::ProcessGTEnter, GTWaiting cleared"
+    },
+    {
+      "candidate": "0x14077505a",
+      "entry": "0x140774970",
+      "end": "0x1407751ba",
+      "unwind": "0x1418aa840",
+      "reason": "RIP LEA -> CDlgTeamStateHint::OnTick, wrong index, icon size %d, ownSize %d"
+    },
+    {
+      "candidate": "0x140a9f117",
+      "entry": "0x140a9f0c0",
+      "end": "0x140a9f15e",
+      "unwind": "0x141956398",
+      "reason": "RIP LEA -> CECTeamMan::OnMsgHstJoinTeam"
+    },
+    {
+      "candidate": "0x140aa3e3d",
+      "entry": "0x140aa3e20",
+      "end": "0x140aa3fa5",
+      "unwind": "0x1419564f0",
+      "reason": "RIP LEA -> CECHostPlayer::OnMsgHstTeamInvite, host = %d, id = %d"
+    },
+    {
+      "candidate": "0x140ad81ac",
+      "entry": "0x140ad8030",
+      "end": "0x140ad81ed",
+      "unwind": "0x141959b78",
+      "reason": "RIP LEA -> CECHostPlayer::TeamInvite: reason = 4, id = %d"
+    },
+    {
+      "candidate": "0x140ad82a2",
+      "entry": "0x140ad81f0",
+      "end": "0x140ad82d1",
+      "unwind": "0x141959b38",
+      "reason": "RIP LEA -> CECHostPlayer::TeamInvite: reason = 3, id = %d"
+    },
+    {
+      "candidate": "0x140b56229",
+      "entry": "0x140b56210",
+      "end": "0x140b563bc",
+      "unwind": "0x141975a5c",
+      "reason": "RIP LEA -> TeamInviteOrAskJoin, host = %d, id = %d"
+    },
+    {
+      "candidate": "0x140b56299",
+      "entry": "0x140b56210",
+      "end": "0x140b563bc",
+      "unwind": "0x141975a5c",
+      "reason": "RIP LEA -> TeamInviteOrAskJoin, target has a team"
+    },
+    {
+      "candidate": "0x140b562bd",
+      "entry": "0x140b56210",
+      "end": "0x140b563bc",
+      "unwind": "0x141975a5c",
+      "reason": "RIP LEA -> TeamInviteOrAskJoin, target has no team"
+    },
+    {
+      "candidate": "0x140b562e1",
+      "entry": "0x140b56210",
+      "end": "0x140b563bc",
+      "unwind": "0x141975a5c",
+      "reason": "RIP LEA -> TeamInviteOrAskJoin, host dont know wether target is in a team"
+    },
+    {
+      "candidate": "0x140cfe608",
+      "entry": "0x140cfe5c0",
+      "end": "0x140cfe62f",
+      "unwind": "0x1419bc7e8",
+      "reason": "RIP LEA -> c2s_SendCmdTeamInvite, host = %d, id = %d"
+    },
+    {
+      "candidate": "0x140d4f8f1",
+      "entry": "0x140d4f840",
+      "end": "0x140d4f9c0",
+      "unwind": "0x1419d1208",
+      "reason": "RIP LEA -> CECTeam::UpdateMemberInfo by GetPlayerBriefInfo,for cid = %d,profession = %d,gender = %d"
+    },
+    {
+      "candidate": "0x140d4f9ea",
+      "entry": "0x140d4f9d8",
+      "end": "0x140d4fa29",
+      "unwind": "0x1419d125c",
+      "reason": "RIP LEA -> CECTeam::UpdateMemberOrderInfo(), there is wrong data , count = %d"
+    },
+    {
+      "candidate": "0x140d4fa04",
+      "entry": "0x140d4f9d8",
+      "end": "0x140d4fa29",
+      "unwind": "0x1419d125c",
+      "reason": "RIP LEA -> CECTeam::UpdateMemberOrderInfo(), there is wrong data ,data count = %d,member data = %d"
+    },
+    {
+      "candidate": "0x140d4fda4",
+      "entry": "0x140d4fb30",
+      "end": "0x140d50012",
+      "unwind": "0x1419d1198",
+      "reason": "RIP LEA -> CECTeam::UpdateTeamData,find current menbers. m_aMembers.GetSize():%d"
+    },
+    {
+      "candidate": "0x140d501cc",
+      "entry": "0x140d500a0",
+      "end": "0x140d5021d",
+      "unwind": "0x1419d1354",
+      "reason": "RIP LEA -> CECTeamIconHandler::OnLoad(): Failed to open sprite file <%s>."
+    },
+    {
+      "candidate": "0x140d50ac4",
+      "entry": "0x140d50a70",
+      "end": "0x140d50b0d",
+      "unwind": "0x1419d15cc",
+      "reason": "RIP LEA -> CECTeamMan::CreateTeam"
+    },
+    {
+      "candidate": "0x1411722c0",
+      "entry": "0x1411722c0",
+      "end": "0x141172480",
+      "unwind": "0x141a9a950",
+      "reason": "RTTI vtable .?AVCDlgTeamContext@@ slot 2"
+    },
+    {
+      "candidate": "0x14115eb80",
+      "entry": "0x14115eb80",
+      "end": "0x14115fc3c",
+      "unwind": "0x141a96f90",
+      "reason": "RTTI vtable .?AVCDlgTeamContext@@ slot 3"
+    },
+    {
+      "candidate": "0x1411601c0",
+      "entry": "0x1411601c0",
+      "end": "0x141160228",
+      "unwind": "0x141a97268",
+      "reason": "RTTI vtable .?AVCDlgTeamContext@@ slot 4"
+    },
+    {
+      "candidate": "0x141172880",
+      "entry": "0x141172880",
+      "end": "0x141172952",
+      "unwind": "0x141a9a860",
+      "reason": "RTTI vtable .?AVCDlgTeamContext@@ slot 5"
+    },
+    {
+      "candidate": "0x141172c40",
+      "entry": "0x141172c40",
+      "end": "0x141172dc5",
+      "unwind": "0x141a9a9a0",
+      "reason": "RTTI vtable .?AVCDlgTeamContext@@ slot 6"
+    },
+    {
+      "candidate": "0x140776d90",
+      "entry": "0x140776d90",
+      "end": "0x140776dbb",
+      "unwind": "0x1418aadd8",
+      "reason": "RTTI vtable .?AVCDlgTeamContext@@ slot 7"
+    },
+    {
+      "candidate": "0x141162a10",
+      "entry": "0x141162a10",
+      "end": "0x1411636c2",
+      "unwind": "0x141a9736c",
+      "reason": "RTTI vtable .?AVCDlgTeamContext@@ slot 8"
+    },
+    {
+      "candidate": "0x1403a3730",
+      "entry": "0x1403a3730",
+      "end": "0x1403a3789",
+      "unwind": "0x1417d1e4c",
+      "reason": "RTTI vtable .?AVCDlgTeamContext@@ slot 9"
+    },
+    {
+      "candidate": "0x1411604d0",
+      "entry": "0x1411604d0",
+      "end": "0x141160509",
+      "unwind": "0x141a97638",
+      "reason": "RTTI vtable .?AVCDlgTeamContext@@ slot 10"
+    },
+    {
+      "candidate": "0x141159ef0",
+      "entry": "0x141159ef0",
+      "end": "0x14115a3b0",
+      "unwind": "0x141a976c0",
+      "reason": "RTTI vtable .?AVCDlgTeamContext@@ slot 12"
+    },
+    {
+      "candidate": "0x14115b730",
+      "entry": "0x14115b730",
+      "end": "0x14115b745",
+      "unwind": "0x141a979e4",
+      "reason": "RTTI vtable .?AVCDlgTeamContext@@ slot 13"
+    },
+    {
+      "candidate": "0x1411602b0",
+      "entry": "0x1411602b0",
+      "end": "0x1411602e8",
+      "unwind": "0x141a97a0c",
+      "reason": "RTTI vtable .?AVCDlgTeamContext@@ slot 14"
+    },
+    {
+      "candidate": "0x14115ab00",
+      "entry": "0x14115ab00",
+      "end": "0x14115ab37",
+      "unwind": "0x141a97a3c",
+      "reason": "RTTI vtable .?AVCDlgTeamContext@@ slot 15"
+    },
+    {
+      "candidate": "0x141164010",
+      "entry": "0x141164010",
+      "end": "0x141164911",
+      "unwind": "0x141a97d08",
+      "reason": "RTTI vtable .?AVCDlgTeamContext@@ slot 18"
+    },
+    {
+      "candidate": "0x14115bdf0",
+      "entry": "0x14115bdf0",
+      "end": "0x14115c570",
+      "unwind": "0x141a97d18",
+      "reason": "RTTI vtable .?AVCDlgTeamContext@@ slot 19"
+    },
+    {
+      "candidate": "0x14076fdf0",
+      "entry": "0x14076fdf0",
+      "end": "0x14076fe24",
+      "unwind": "0x1418a9a84",
+      "reason": "RTTI vtable .?AVCDlgTeamContext@@ slot 20"
+    },
+    {
+      "candidate": "0x141162820",
+      "entry": "0x141162820",
+      "end": "0x141162a01",
+      "unwind": "0x141a98154",
+      "reason": "RTTI vtable .?AVCDlgTeamContext@@ slot 21"
+    },
+    {
+      "candidate": "0x141159820",
+      "entry": "0x141159820",
+      "end": "0x141159858",
+      "unwind": "0x141a9816c",
+      "reason": "RTTI vtable .?AVCDlgTeamContext@@ slot 22"
+    },
+    {
+      "candidate": "0x14115dcb0",
+      "entry": "0x14115dcb0",
+      "end": "0x14115ddd3",
+      "unwind": "0x141a98174",
+      "reason": "RTTI vtable .?AVCDlgTeamContext@@ slot 23"
+    },
+    {
+      "candidate": "0x140776b50",
+      "entry": "0x140776b50",
+      "end": "0x140776b6c",
+      "unwind": "0x1418aae40",
+      "reason": "RTTI vtable .?AVCDlgTeamContext@@ slot 26"
+    },
+    {
+      "candidate": "0x140776ad0",
+      "entry": "0x140776ad0",
+      "end": "0x140776af1",
+      "unwind": "0x1418aade8",
+      "reason": "RTTI vtable .?AVCDlgTeamContext@@ slot 27"
+    },
+    {
+      "candidate": "0x140776a60",
+      "entry": "0x140776a60",
+      "end": "0x140776a9a",
+      "unwind": "0x1418aae38",
+      "reason": "RTTI vtable .?AVCDlgTeamContext@@ slot 28"
+    },
+    {
+      "candidate": "0x1403a3620",
+      "entry": "0x1403a3620",
+      "end": "0x1403a367d",
+      "unwind": "0x1417d2018",
+      "reason": "RTTI vtable .?AVCDlgTeamContext@@ slot 30"
+    },
+    {
+      "candidate": "0x1403a31b0",
+      "entry": "0x1403a31b0",
+      "end": "0x1403a32d7",
+      "unwind": "0x1417d1fc4",
+      "reason": "RTTI vtable .?AVCDlgTeamContext@@ slot 31"
+    },
+    {
+      "candidate": "0x1411722c0",
+      "entry": "0x1411722c0",
+      "end": "0x141172480",
+      "unwind": "0x141a9a950",
+      "reason": "RTTI vtable .?AVCDlgTeamMate@@ slot 2"
+    },
+    {
+      "candidate": "0x14115eb80",
+      "entry": "0x14115eb80",
+      "end": "0x14115fc3c",
+      "unwind": "0x141a96f90",
+      "reason": "RTTI vtable .?AVCDlgTeamMate@@ slot 3"
+    },
+    {
+      "candidate": "0x1411601c0",
+      "entry": "0x1411601c0",
+      "end": "0x141160228",
+      "unwind": "0x141a97268",
+      "reason": "RTTI vtable .?AVCDlgTeamMate@@ slot 4"
+    },
+    {
+      "candidate": "0x141172880",
+      "entry": "0x141172880",
+      "end": "0x141172952",
+      "unwind": "0x141a9a860",
+      "reason": "RTTI vtable .?AVCDlgTeamMate@@ slot 5"
+    },
+    {
+      "candidate": "0x141172c40",
+      "entry": "0x141172c40",
+      "end": "0x141172dc5",
+      "unwind": "0x141a9a9a0",
+      "reason": "RTTI vtable .?AVCDlgTeamMate@@ slot 6"
+    },
+    {
+      "candidate": "0x140776d90",
+      "entry": "0x140776d90",
+      "end": "0x140776dbb",
+      "unwind": "0x1418aadd8",
+      "reason": "RTTI vtable .?AVCDlgTeamMate@@ slot 7"
+    },
+    {
+      "candidate": "0x141162a10",
+      "entry": "0x141162a10",
+      "end": "0x1411636c2",
+      "unwind": "0x141a9736c",
+      "reason": "RTTI vtable .?AVCDlgTeamMate@@ slot 8"
+    },
+    {
+      "candidate": "0x1403a3730",
+      "entry": "0x1403a3730",
+      "end": "0x1403a3789",
+      "unwind": "0x1417d1e4c",
+      "reason": "RTTI vtable .?AVCDlgTeamMate@@ slot 9"
+    },
+    {
+      "candidate": "0x1411604d0",
+      "entry": "0x1411604d0",
+      "end": "0x141160509",
+      "unwind": "0x141a97638",
+      "reason": "RTTI vtable .?AVCDlgTeamMate@@ slot 10"
+    },
+    {
+      "candidate": "0x141159ef0",
+      "entry": "0x141159ef0",
+      "end": "0x14115a3b0",
+      "unwind": "0x141a976c0",
+      "reason": "RTTI vtable .?AVCDlgTeamMate@@ slot 12"
+    },
+    {
+      "candidate": "0x14115b730",
+      "entry": "0x14115b730",
+      "end": "0x14115b745",
+      "unwind": "0x141a979e4",
+      "reason": "RTTI vtable .?AVCDlgTeamMate@@ slot 13"
+    },
+    {
+      "candidate": "0x1411602b0",
+      "entry": "0x1411602b0",
+      "end": "0x1411602e8",
+      "unwind": "0x141a97a0c",
+      "reason": "RTTI vtable .?AVCDlgTeamMate@@ slot 14"
+    },
+    {
+      "candidate": "0x14115ab00",
+      "entry": "0x14115ab00",
+      "end": "0x14115ab37",
+      "unwind": "0x141a97a3c",
+      "reason": "RTTI vtable .?AVCDlgTeamMate@@ slot 15"
+    },
+    {
+      "candidate": "0x141164010",
+      "entry": "0x141164010",
+      "end": "0x141164911",
+      "unwind": "0x141a97d08",
+      "reason": "RTTI vtable .?AVCDlgTeamMate@@ slot 18"
+    },
+    {
+      "candidate": "0x14115bdf0",
+      "entry": "0x14115bdf0",
+      "end": "0x14115c570",
+      "unwind": "0x141a97d18",
+      "reason": "RTTI vtable .?AVCDlgTeamMate@@ slot 19"
+    },
+    {
+      "candidate": "0x1407734a0",
+      "entry": "0x1407734a0",
+      "end": "0x1407734d4",
+      "unwind": "0x1418aa684",
+      "reason": "RTTI vtable .?AVCDlgTeamMate@@ slot 20"
+    },
+    {
+      "candidate": "0x141162820",
+      "entry": "0x141162820",
+      "end": "0x141162a01",
+      "unwind": "0x141a98154",
+      "reason": "RTTI vtable .?AVCDlgTeamMate@@ slot 21"
+    },
+    {
+      "candidate": "0x141159820",
+      "entry": "0x141159820",
+      "end": "0x141159858",
+      "unwind": "0x141a9816c",
+      "reason": "RTTI vtable .?AVCDlgTeamMate@@ slot 22"
+    },
+    {
+      "candidate": "0x14115dcb0",
+      "entry": "0x14115dcb0",
+      "end": "0x14115ddd3",
+      "unwind": "0x141a98174",
+      "reason": "RTTI vtable .?AVCDlgTeamMate@@ slot 23"
+    },
+    {
+      "candidate": "0x140776ad0",
+      "entry": "0x140776ad0",
+      "end": "0x140776af1",
+      "unwind": "0x1418aade8",
+      "reason": "RTTI vtable .?AVCDlgTeamMate@@ slot 27"
+    },
+    {
+      "candidate": "0x140776a60",
+      "entry": "0x140776a60",
+      "end": "0x140776a9a",
+      "unwind": "0x1418aae38",
+      "reason": "RTTI vtable .?AVCDlgTeamMate@@ slot 28"
+    },
+    {
+      "candidate": "0x140773540",
+      "entry": "0x140773540",
+      "end": "0x1407737e4",
+      "unwind": "0x1418aa668",
+      "reason": "RTTI vtable .?AVCDlgTeamMate@@ slot 29"
+    },
+    {
+      "candidate": "0x1403a3620",
+      "entry": "0x1403a3620",
+      "end": "0x1403a367d",
+      "unwind": "0x1417d2018",
+      "reason": "RTTI vtable .?AVCDlgTeamMate@@ slot 30"
+    },
+    {
+      "candidate": "0x1403a31b0",
+      "entry": "0x1403a31b0",
+      "end": "0x1403a32d7",
+      "unwind": "0x1417d1fc4",
+      "reason": "RTTI vtable .?AVCDlgTeamMate@@ slot 31"
+    },
+    {
+      "candidate": "0x1411722c0",
+      "entry": "0x1411722c0",
+      "end": "0x141172480",
+      "unwind": "0x141a9a950",
+      "reason": "RTTI vtable .?AVCDlgTeamMain@@ slot 2"
+    },
+    {
+      "candidate": "0x14115eb80",
+      "entry": "0x14115eb80",
+      "end": "0x14115fc3c",
+      "unwind": "0x141a96f90",
+      "reason": "RTTI vtable .?AVCDlgTeamMain@@ slot 3"
+    },
+    {
+      "candidate": "0x1411601c0",
+      "entry": "0x1411601c0",
+      "end": "0x141160228",
+      "unwind": "0x141a97268",
+      "reason": "RTTI vtable .?AVCDlgTeamMain@@ slot 4"
+    },
+    {
+      "candidate": "0x141172880",
+      "entry": "0x141172880",
+      "end": "0x141172952",
+      "unwind": "0x141a9a860",
+      "reason": "RTTI vtable .?AVCDlgTeamMain@@ slot 5"
+    },
+    {
+      "candidate": "0x141172c40",
+      "entry": "0x141172c40",
+      "end": "0x141172dc5",
+      "unwind": "0x141a9a9a0",
+      "reason": "RTTI vtable .?AVCDlgTeamMain@@ slot 6"
+    },
+    {
+      "candidate": "0x140776d90",
+      "entry": "0x140776d90",
+      "end": "0x140776dbb",
+      "unwind": "0x1418aadd8",
+      "reason": "RTTI vtable .?AVCDlgTeamMain@@ slot 7"
+    },
+    {
+      "candidate": "0x141162a10",
+      "entry": "0x141162a10",
+      "end": "0x1411636c2",
+      "unwind": "0x141a9736c",
+      "reason": "RTTI vtable .?AVCDlgTeamMain@@ slot 8"
+    },
+    {
+      "candidate": "0x1403a3730",
+      "entry": "0x1403a3730",
+      "end": "0x1403a3789",
+      "unwind": "0x1417d1e4c",
+      "reason": "RTTI vtable .?AVCDlgTeamMain@@ slot 9"
+    },
+    {
+      "candidate": "0x1411604d0",
+      "entry": "0x1411604d0",
+      "end": "0x141160509",
+      "unwind": "0x141a97638",
+      "reason": "RTTI vtable .?AVCDlgTeamMain@@ slot 10"
+    },
+    {
+      "candidate": "0x141159ef0",
+      "entry": "0x141159ef0",
+      "end": "0x14115a3b0",
+      "unwind": "0x141a976c0",
+      "reason": "RTTI vtable .?AVCDlgTeamMain@@ slot 12"
+    },
+    {
+      "candidate": "0x14115b730",
+      "entry": "0x14115b730",
+      "end": "0x14115b745",
+      "unwind": "0x141a979e4",
+      "reason": "RTTI vtable .?AVCDlgTeamMain@@ slot 13"
+    },
+    {
+      "candidate": "0x1411602b0",
+      "entry": "0x1411602b0",
+      "end": "0x1411602e8",
+      "unwind": "0x141a97a0c",
+      "reason": "RTTI vtable .?AVCDlgTeamMain@@ slot 14"
+    },
+    {
+      "candidate": "0x14115ab00",
+      "entry": "0x14115ab00",
+      "end": "0x14115ab37",
+      "unwind": "0x141a97a3c",
+      "reason": "RTTI vtable .?AVCDlgTeamMain@@ slot 15"
+    },
+    {
+      "candidate": "0x141164010",
+      "entry": "0x141164010",
+      "end": "0x141164911",
+      "unwind": "0x141a97d08",
+      "reason": "RTTI vtable .?AVCDlgTeamMain@@ slot 18"
+    },
+    {
+      "candidate": "0x14115bdf0",
+      "entry": "0x14115bdf0",
+      "end": "0x14115c570",
+      "unwind": "0x141a97d18",
+      "reason": "RTTI vtable .?AVCDlgTeamMain@@ slot 19"
+    },
+    {
+      "candidate": "0x140771720",
+      "entry": "0x140771720",
+      "end": "0x140771754",
+      "unwind": "0x1418a9fe0",
+      "reason": "RTTI vtable .?AVCDlgTeamMain@@ slot 20"
+    },
+    {
+      "candidate": "0x141162820",
+      "entry": "0x141162820",
+      "end": "0x141162a01",
+      "unwind": "0x141a98154",
+      "reason": "RTTI vtable .?AVCDlgTeamMain@@ slot 21"
+    },
+    {
+      "candidate": "0x141159820",
+      "entry": "0x141159820",
+      "end": "0x141159858",
+      "unwind": "0x141a9816c",
+      "reason": "RTTI vtable .?AVCDlgTeamMain@@ slot 22"
+    },
+    {
+      "candidate": "0x14115dcb0",
+      "entry": "0x14115dcb0",
+      "end": "0x14115ddd3",
+      "unwind": "0x141a98174",
+      "reason": "RTTI vtable .?AVCDlgTeamMain@@ slot 23"
+    },
+    {
+      "candidate": "0x140771ae0",
+      "entry": "0x140771ae0",
+      "end": "0x1407720d1",
+      "unwind": "0x1418a9ee0",
+      "reason": "RTTI vtable .?AVCDlgTeamMain@@ slot 24"
+    },
+    {
+      "candidate": "0x1407720f0",
+      "entry": "0x1407720f0",
+      "end": "0x140772218",
+      "unwind": "0x1418a9f90",
+      "reason": "RTTI vtable .?AVCDlgTeamMain@@ slot 26"
+    },
+    {
+      "candidate": "0x140776a60",
+      "entry": "0x140776a60",
+      "end": "0x140776a9a",
+      "unwind": "0x1418aae38",
+      "reason": "RTTI vtable .?AVCDlgTeamMain@@ slot 28"
+    },
+    {
+      "candidate": "0x1403a3620",
+      "entry": "0x1403a3620",
+      "end": "0x1403a367d",
+      "unwind": "0x1417d2018",
+      "reason": "RTTI vtable .?AVCDlgTeamMain@@ slot 30"
+    },
+    {
+      "candidate": "0x1403a31b0",
+      "entry": "0x1403a31b0",
+      "end": "0x1403a32d7",
+      "unwind": "0x1417d1fc4",
+      "reason": "RTTI vtable .?AVCDlgTeamMain@@ slot 31"
+    },
+    {
+      "candidate": "0x140d4f1b0",
+      "entry": "0x140d4f1b0",
+      "end": "0x140d4f1e4",
+      "unwind": "0x1419d1348",
+      "reason": "RTTI vtable .?AVCECTeam@@ slot 0"
+    },
+    {
+      "candidate": "0x140d4f1f0",
+      "entry": "0x140d4f1f0",
+      "end": "0x140d4f232",
+      "unwind": "0x1419d10f0",
+      "reason": "RTTI vtable .?AVCECTeamMember@@ slot 0"
+    },
+    {
+      "candidate": "0x140d509c0",
+      "entry": "0x140d509c0",
+      "end": "0x140d509f4",
+      "unwind": "0x1419d16e8",
+      "reason": "RTTI vtable .?AVCECTeamMan@@ slot 0"
+    },
+    {
+      "candidate": "0x140e76630",
+      "entry": "0x140e76630",
+      "end": "0x140e7667b",
+      "unwind": "0x141a0ef64",
+      "reason": "Bot att.packet (constant; compatibility not assumed)"
+    }
+  ]
+}

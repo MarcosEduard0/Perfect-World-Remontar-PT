@@ -1,0 +1,18 @@
+REMONTAR PT - PROTOTIPO
+
+Requisitos: Windows x64, .NET Desktop Runtime 10 x64 e o cliente beta suportado.
+Mantenha todos os arquivos desta pasta juntos.
+
+1. Abra RemontarPT.exe.
+2. Atualize os clientes e selecione o ID do personagem lider de uma PT.
+3. Use Remontar PT ou Definir atalho para escolher sua tecla.
+4. Os convidados devem aceitar os convites no jogo.
+
+O atalho atua no cliente selecionado, inclusive em segundo plano.
+Parar impede novos comandos, sem desfazer os ja solicitados.
+Falha ou grupo incompleto: confira o jogo e atualize os clientes antes de tentar novamente.
+Preferencias e logs: %LOCALAPPDATA%\RemontarPT\
+
+O fluxo foi testado em processos reais ate tres integrantes pelos auxiliares de investigacao.
+O prototipo .NET passou por simulacoes, leitura real e verificacao de interface/hotkeys.
+Nao realiza operacoes ao abrir a janela; nao aceita pelos outros jogadores.

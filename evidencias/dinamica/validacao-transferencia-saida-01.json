@@ -1,0 +1,21 @@
+{
+  "scope": "Conferência offline do registro do teste real autorizado; não repete ações.",
+  "log": "evidencias/dinamica/transferencia-saida-teste-01.jsonl",
+  "checks": {
+    "exatamente_uma_transferencia": true,
+    "exatamente_uma_saida": true,
+    "transferencia_precede_saida": true,
+    "lider_confirmado_nos_dois": true,
+    "integrantes_preservados_na_transferencia": true,
+    "ambos_sem_pt_no_final": true,
+    "mesmas_instancias_e_personagens": true,
+    "teste_concluido_sem_parada": true
+  },
+  "passed": true,
+  "observed_seconds": {
+    "transfer_until_two_consistent_observations": 0.707,
+    "leave_until_two_consistent_observations": 0.706,
+    "first_request_until_final_confirmation": 1.48
+  },
+  "timing_limit": "Inclui polling e leituras; amostra única, não benchmark nem latência de rede."
+}

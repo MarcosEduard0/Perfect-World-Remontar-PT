@@ -1,0 +1,62 @@
+[
+  {
+    "string_va": "0x1414e5cf0",
+    "command": "OpenT",
+    "handler_va": "0x140770320",
+    "evidence": "FUN_14008e720, stores low32 + high32=1"
+  },
+  {
+    "string_va": "0x1414e5cf8",
+    "command": "GroupLeave",
+    "handler_va": "0x14076ffc0",
+    "evidence": "FUN_14008e720, stores low32 + high32=1"
+  },
+  {
+    "string_va": "0x1414e5d08",
+    "command": "GroupDisband",
+    "handler_va": "0x14076ffc0",
+    "evidence": "FUN_14008e720, stores low32 + high32=1"
+  },
+  {
+    "string_va": "0x141427bf0",
+    "command": "Whisper",
+    "handler_va": "0x1407704f0",
+    "evidence": "FUN_14008e720, stores low32 + high32=1"
+  },
+  {
+    "string_va": "0x1414e5d18",
+    "command": "MakeLeader",
+    "handler_va": "0x1407701f0",
+    "evidence": "FUN_14008e720, stores low32 + high32=1"
+  },
+  {
+    "string_va": "0x141436870",
+    "command": "Kick",
+    "handler_va": "0x1407700c0",
+    "evidence": "FUN_14008e720, stores low32 + high32=1"
+  },
+  {
+    "string_va": "0x141427bf8",
+    "command": "Trade",
+    "handler_va": "0x1407703b0",
+    "evidence": "FUN_14008e720, stores low32 + high32=1"
+  },
+  {
+    "string_va": "0x141427be8",
+    "command": "Follow",
+    "handler_va": "0x14076ff50",
+    "evidence": "FUN_14008e720, stores low32 + high32=1"
+  },
+  {
+    "string_va": "0x1414e5d24",
+    "command": "Assist",
+    "handler_va": "0x14076ff00",
+    "evidence": "FUN_14008e720, stores low32 + high32=1"
+  },
+  {
+    "string_va": "0x141427c00",
+    "command": "Summon",
+    "handler_va": "0x140770360",
+    "evidence": "FUN_14008e720, stores low32 + high32=1"
+  }
+]

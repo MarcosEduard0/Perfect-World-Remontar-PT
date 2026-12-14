@@ -1,0 +1,142 @@
+{
+    "pid":  56076,
+    "title":  "Remontar PT — Protótipo",
+    "window_handle":  55512656,
+    "responding":  true,
+    "executable_path":  "C:\\Users\\Marcos Eduardo\\Desktop\\Programas PW\\Projetos\\Perfect World Remontar PT\\app\\RemontarPT.exe",
+    "scope":  "Conferencia da janela do prototipo; sem acionar botoes ou atalhos",
+    "controls":  [
+                     {
+                         "name":  "",
+                         "automation_id":  "",
+                         "control_type":  "ControlType.Pane",
+                         "enabled":  true
+                     },
+                     {
+                         "name":  "Remontar grupo",
+                         "automation_id":  "",
+                         "control_type":  "ControlType.Text",
+                         "enabled":  true
+                     },
+                     {
+                         "name":  "Cliente do jogo",
+                         "automation_id":  "",
+                         "control_type":  "ControlType.Text",
+                         "enabled":  true
+                     },
+                     {
+                         "name":  "Cliente do jogo",
+                         "automation_id":  "",
+                         "control_type":  "ControlType.Pane",
+                         "enabled":  true
+                     },
+                     {
+                         "name":  "Cliente do jogo",
+                         "automation_id":  "Clients",
+                         "control_type":  "ControlType.ComboBox",
+                         "enabled":  true
+                     },
+                     {
+                         "name":  "Cliente do jogo",
+                         "automation_id":  "",
+                         "control_type":  "ControlType.Text",
+                         "enabled":  true
+                     },
+                     {
+                         "name":  "Abrir",
+                         "automation_id":  "",
+                         "control_type":  "ControlType.Button",
+                         "enabled":  true
+                     },
+                     {
+                         "name":  "Atualizar clientes",
+                         "automation_id":  "",
+                         "control_type":  "ControlType.Button",
+                         "enabled":  true
+                     },
+                     {
+                         "name":  "",
+                         "automation_id":  "",
+                         "control_type":  "ControlType.Pane",
+                         "enabled":  true
+                     },
+                     {
+                         "name":  "Definir atalho…",
+                         "automation_id":  "ChooseHotkey",
+                         "control_type":  "ControlType.Button",
+                         "enabled":  true
+                     },
+                     {
+                         "name":  "Não configurado",
+                         "automation_id":  "",
+                         "control_type":  "ControlType.Text",
+                         "enabled":  true
+                     },
+                     {
+                         "name":  "O botão e o atalho agem no cliente selecionado, inclusive em segundo plano.\nOs integrantes precisam aceitar os convites no jogo.",
+                         "automation_id":  "",
+                         "control_type":  "ControlType.Text",
+                         "enabled":  true
+                     },
+                     {
+                         "name":  "O botão e o atalho agem no cliente selecionado, inclusive em segundo plano.\nOs integrantes precisam aceitar os convites no jogo.",
+                         "automation_id":  "",
+                         "control_type":  "ControlType.Pane",
+                         "enabled":  true
+                     },
+                     {
+                         "name":  "Remontar PT",
+                         "automation_id":  "Remount",
+                         "control_type":  "ControlType.Button",
+                         "enabled":  false
+                     },
+                     {
+                         "name":  "Parar",
+                         "automation_id":  "",
+                         "control_type":  "ControlType.Button",
+                         "enabled":  false
+                     },
+                     {
+                         "name":  "Integrantes preservados",
+                         "automation_id":  "",
+                         "control_type":  "ControlType.Text",
+                         "enabled":  true
+                     },
+                     {
+                         "name":  "Integrantes preservados",
+                         "automation_id":  "",
+                         "control_type":  "ControlType.Edit",
+                         "enabled":  true
+                     },
+                     {
+                         "name":  "",
+                         "automation_id":  "",
+                         "control_type":  "ControlType.Pane",
+                         "enabled":  true
+                     },
+                     {
+                         "name":  "",
+                         "automation_id":  "",
+                         "control_type":  "ControlType.ProgressBar",
+                         "enabled":  true
+                     },
+                     {
+                         "name":  "Selecione o cliente líder para começar.",
+                         "automation_id":  "",
+                         "control_type":  "ControlType.Text",
+                         "enabled":  true
+                     },
+                     {
+                         "name":  "Ver registros",
+                         "automation_id":  "",
+                         "control_type":  "ControlType.Text",
+                         "enabled":  true
+                     },
+                     {
+                         "name":  "Ver registros",
+                         "automation_id":  "",
+                         "control_type":  "ControlType.Hyperlink",
+                         "enabled":  true
+                     }
+                 ]
+}

@@ -1,0 +1,14 @@
+{
+  "captured_utc": "2026-12-13T23:54:18.097439+00:00",
+  "scope": "Somente consulta/leitura; sem escrita, chamada remota ou comandos de PT.",
+  "processes": [
+    {
+      "pid": 42916,
+      "error": "[WinError 87] Parâmetro incorreto."
+    },
+    {
+      "pid": 77504,
+      "error": "[WinError 87] Parâmetro incorreto."
+    }
+  ]
+}

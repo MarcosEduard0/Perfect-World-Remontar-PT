@@ -1,0 +1,117 @@
+{
+  "captured_utc": "2026-12-13T23:54:54.144578+00:00",
+  "scope": "Captura inicial somente leitura do teste de três integrantes.",
+  "processes": [
+    {
+      "pid": 624,
+      "creation_filetime": 134416794462944170,
+      "image_sha256": "64aa608360362ec6db58d03fb35c4ef78ced4d61b4c11c5a046d17ba55373558",
+      "module_base": "0x140000000",
+      "game": "0x141c43390",
+      "run": "0x1ae0df70",
+      "host": "0x1b176400",
+      "player_id": 382720,
+      "team": "0xcc9ffad0",
+      "host_vtable": "0x14156e440",
+      "team_getter_va": "0x140ac47b0",
+      "team_present": true,
+      "team_vtable": "0x1415bd840",
+      "leader_id": 382720,
+      "member_count": 3,
+      "members": [
+        {
+          "index": 0,
+          "address": "0x3786ea0",
+          "id": 382720
+        },
+        {
+          "index": 1,
+          "address": "0x37869d0",
+          "id": 667936
+        },
+        {
+          "index": 2,
+          "address": "0x158e47bc0",
+          "id": 718128
+        }
+      ],
+      "is_leader": true,
+      "stable_on_recheck": true,
+      "ids_consistent": true
+    },
+    {
+      "pid": 44356,
+      "creation_filetime": 134416794422615339,
+      "image_sha256": "64aa608360362ec6db58d03fb35c4ef78ced4d61b4c11c5a046d17ba55373558",
+      "module_base": "0x140000000",
+      "game": "0x141c43390",
+      "run": "0x683cbf70",
+      "host": "0xac6234e0",
+      "player_id": 667936,
+      "team": "0xd0b3f7f0",
+      "host_vtable": "0x14156e440",
+      "team_getter_va": "0x140ac47b0",
+      "team_present": true,
+      "team_vtable": "0x1415bd840",
+      "leader_id": 382720,
+      "member_count": 3,
+      "members": [
+        {
+          "index": 0,
+          "address": "0x15d769c30",
+          "id": 382720
+        },
+        {
+          "index": 1,
+          "address": "0x15d769b80",
+          "id": 667936
+        },
+        {
+          "index": 2,
+          "address": "0x15d769ad0",
+          "id": 718128
+        }
+      ],
+      "is_leader": false,
+      "stable_on_recheck": true,
+      "ids_consistent": true
+    },
+    {
+      "pid": 81944,
+      "creation_filetime": 134416795248681607,
+      "image_sha256": "64aa608360362ec6db58d03fb35c4ef78ced4d61b4c11c5a046d17ba55373558",
+      "module_base": "0x140000000",
+      "game": "0x141c43390",
+      "run": "0x683a1380",
+      "host": "0xbc127040",
+      "player_id": 718128,
+      "team": "0xd2a97a10",
+      "host_vtable": "0x14156e440",
+      "team_getter_va": "0x140ac47b0",
+      "team_present": true,
+      "team_vtable": "0x1415bd840",
+      "leader_id": 382720,
+      "member_count": 3,
+      "members": [
+        {
+          "index": 0,
+          "address": "0x16cfa45d0",
+          "id": 382720
+        },
+        {
+          "index": 1,
+          "address": "0x16cfa4470",
+          "id": 667936
+        },
+        {
+          "index": 2,
+          "address": "0x16cfa4520",
+          "id": 718128
+        }
+      ],
+      "is_leader": false,
+      "stable_on_recheck": true,
+      "ids_consistent": true
+    }
+  ]
+}

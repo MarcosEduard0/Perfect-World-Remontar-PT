@@ -1,0 +1,16 @@
+{
+  "manualButton": "Remontar PT",
+  "manualDisabledWithoutClient": true,
+  "hotkeyButton": "Definir atalho\u2026",
+  "registeredHotkey": null,
+  "stopDisabledWhenIdle": true,
+  "automaticActions": false,
+  "manualButtonVisible": true,
+  "hotkeyButtonVisible": true,
+  "clientSelectorCreated": true,
+  "width": 746,
+  "height": 600,
+  "hotkeyRegistrationVerified": true,
+  "hotkeyConflictPreservesOld": true,
+  "hotkeyReleaseVerified": true
+}

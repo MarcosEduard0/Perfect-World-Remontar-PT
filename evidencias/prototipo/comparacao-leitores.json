@@ -1,0 +1,25 @@
+{
+  "captured_utc": "2026-12-14T00:11:08.904699+00:00",
+  "scope": "Comparação somente leitura Python/.NET, sem ações.",
+  "comparison": [
+    {
+      "pid": 624,
+      "player_id": 382720,
+      "team_present": false,
+      "readers_agree": true
+    },
+    {
+      "pid": 44356,
+      "player_id": 667936,
+      "team_present": false,
+      "readers_agree": true
+    },
+    {
+      "pid": 81944,
+      "player_id": 718128,
+      "team_present": false,
+      "readers_agree": true
+    }
+  ],
+  "passed": true
+}

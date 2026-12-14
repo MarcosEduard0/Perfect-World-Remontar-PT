@@ -1,0 +1,140 @@
+RID  Token       Attributes                                                Name                            Namespace                 BaseType    FieldList  MethodList
+---  ----------  --------------------------------------------------------  ------------------------------  ------------------------  ----------  ---------  ----------
+1    0x02000001  NotPublic                                                 <Module>                                                  nil         1          1
+2    0x02000002  Public, BeforeFieldInit                                   JogadorUI                                                 0x01000010  1          1
+3    0x02000003  Public, BeforeFieldInit                                   MemFunctions                                              0x01000010  16         11
+4    0x02000004  Public, BeforeFieldInit                                   MemoryDumpHelper                                          0x01000010  23         46
+5    0x02000005  Public, Abstract, Sealed, BeforeFieldInit                 WinApi                          PWFrameWork               0x01000010  25         50
+6    0x02000006  Public, BeforeFieldInit                                   PacketSender                    PerfectWorld              0x01000010  34         80
+7    0x02000007  Public, BeforeFieldInit                                   Memoria                         Read_Write_ProcessMemory  0x01000010  360        201
+8    0x02000008  Public, BeforeFieldInit                                   Memoria64                       Read_Write_ProcessMemory  0x01000010  373        261
+9    0x02000009  Public, BeforeFieldInit                                   Form1                           Auto_Target               0x01000036  390        334
+10   0x0200000A  Public, BeforeFieldInit                                   Hook                            Auto_Target               0x01000010  756        649
+11   0x0200000B  Public, Abstract, Sealed, BeforeFieldInit                 att                             Auto_Target               0x01000010  758        653
+12   0x0200000C  Abstract, Sealed, BeforeFieldInit                         Program                         Auto_Target               0x01000010  814        655
+13   0x0200000D  BeforeFieldInit                                           Resources                       Auto_Target.Properties    0x01000010  814        656
+14   0x0200000E  Sealed, BeforeFieldInit                                   Settings                        Auto_Target.Properties    0x01000063  816        665
+15   0x0200000F  BeforeFieldInit                                           EncotrarProcesso                Pet_Auto_MS               0x01000010  817        668
+16   0x02000010  Public, BeforeFieldInit                                   ClientWindow                    Pet_Auto_MS               0x01000010  817        671
+17   0x02000011  BeforeFieldInit                                           AutoPather                      PW                        0x01000010  821        683
+18   0x02000012  BeforeFieldInit                                           MemoryManager                   PW                        0x01000010  826        686
+19   0x02000013  Public, BeforeFieldInit                                   ArrayInventory                  Flay_Haker                0x01000010  827        698
+20   0x02000014  Public, BeforeFieldInit                                   InvetArray                      Flay_Haker                0x01000010  832        707
+21   0x02000015  Public, BeforeFieldInit                                   ArrayPT                         Flay_Haker                0x01000010  835        708
+22   0x02000016  Public, BeforeFieldInit                                   Mats                            Flay_Haker                0x01000010  837        709
+23   0x02000017  BeforeFieldInit                                           PlayerList                      Flay_Haker                0x01000010  843        710
+24   0x02000018  Public, SequentialLayout, Sealed, BeforeFieldInit         SkillList                       Flay_Haker                0x01000023  849        715
+25   0x02000019  Public, SequentialLayout, Sealed, BeforeFieldInit         ListPlayer                      Flay_Haker                0x01000023  853        715
+26   0x0200001A  Public, SequentialLayout, Sealed, BeforeFieldInit         ListMob                         Flay_Haker                0x01000023  864        715
+27   0x0200001B  Sealed                                                    <PrivateImplementationDetails>                            0x01000010  869        715
+28   0x0200001C  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass22_0                                     0x01000010  952        715
+29   0x0200001D  NestedPublic, Sealed                                      ThreadProc                                                0x0100001D  954        717
+30   0x0200001E  NestedPublic, Sealed                                      EncodingType                                              0x01000020  954        721
+31   0x0200001F  NestedPublic, Sealed                                      FreeType                                                  0x01000020  959        721
+32   0x02000020  NestedPublic, Sealed                                      ProcessAccessFlags                                        0x01000020  962        721
+33   0x02000021  NestedPublic, Sealed                                      AllocationType                                            0x01000020  974        721
+34   0x02000022  NestedPublic, Sealed                                      MemoryProtection                                          0x01000020  984        721
+35   0x02000023  NestedPublic, Sealed                                      FreeType                                                  0x01000020  996        721
+36   0x02000024  NestedPublic, Abstract, Sealed, BeforeFieldInit           HWND                                                      0x01000010  999        721
+37   0x02000025  NestedPublic, Sealed                                      SetWinPosFlag                                             0x01000020  1003       722
+38   0x02000026  NestedPublic, Sealed                                      KeyboardHookProc                                          0x0100001D  1019       722
+39   0x02000027  NestedPublic, SequentialLayout, Sealed, BeforeFieldInit   KeyboardHookStruct                                        0x01000023  1019       726
+40   0x02000028  NestedPublic, Sealed                                      Msg                                                       0x01000020  1024       726
+41   0x02000029  NestedPrivate, Sealed                                     EnumWindowsProc                                           0x0100001D  1029       726
+42   0x0200002A  NestedPublic, Sealed                                      WMessages                                                 0x01000020  1029       730
+43   0x0200002B  NestedPublic, Sealed                                      VK                                                        0x01000020  1034       730
+44   0x0200002C  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass59_0                                     0x01000010  1231       730
+45   0x0200002D  NestedPrivate, Sealed                                     EnumWindowsProc                                           0x0100001D  1233       732
+46   0x0200002E  NestedPublic, Sealed                                      WMessages                                                 0x01000020  1233       736
+47   0x0200002F  NestedPublic, Sealed                                      VK                                                        0x01000020  1238       736
+48   0x02000030  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass71_0                                     0x01000010  1435       736
+49   0x02000031  NestedPrivate, SequentialLayout, Sealed, BeforeFieldInit  MODULEENTRY32                                             0x01000023  1437       738
+50   0x02000032  NestedPrivate, SequentialLayout, Sealed, BeforeFieldInit  LUID                                                      0x01000023  1447       738
+51   0x02000033  NestedPrivate, SequentialLayout, Sealed, BeforeFieldInit  TOKEN_PRIVILEGES                                          0x01000023  1449       738
+52   0x02000034  NestedPrivate, Sealed                                     LowLevelMouseProc                                         0x0100001D  1452       738
+53   0x02000035  NestedPublic, Abstract, Sealed, BeforeFieldInit           MouseTeleporteHandler                                     0x01000010  1452       742
+54   0x02000036  NestedPublic, SequentialLayout, Sealed, BeforeFieldInit   Rect                                                      0x01000023  1453       742
+55   0x02000037  NestedPublic, Abstract, Sealed, BeforeFieldInit           DebuggerCheatStyle                                        0x01000010  1457       750
+56   0x02000038  NestedPrivate, Sealed                                     LowLevelKeyboardProc                                      0x0100001D  1457       760
+57   0x02000039  NestedPublic, BeforeFieldInit                             QustID                                                    0x01000010  1457       764
+58   0x0200003A  NestedPrivate, Sealed, Serializable, BeforeFieldInit      <>c                                                       0x01000010  1459       765
+59   0x0200003B  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass161_0                                    0x01000010  1496       803
+60   0x0200003C  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass174_0                                    0x01000010  1499       805
+61   0x0200003D  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass237_0                                    0x01000010  1502       807
+62   0x0200003E  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass237_1                                    0x01000010  1506       809
+63   0x0200003F  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass248_0                                    0x01000010  1508       811
+64   0x02000040  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass255_0                                    0x01000010  1513       813
+65   0x02000041  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass301_0                                    0x01000010  1517       815
+66   0x02000042  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass301_1                                    0x01000010  1519       819
+67   0x02000043  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass425_0                                    0x01000010  1520       821
+68   0x02000044  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass425_1                                    0x01000010  1524       823
+69   0x02000045  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass426_0                                    0x01000010  1526       825
+70   0x02000046  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass426_1                                    0x01000010  1528       827
+71   0x02000047  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass427_0                                    0x01000010  1530       829
+72   0x02000048  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass427_1                                    0x01000010  1532       831
+73   0x02000049  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass428_0                                    0x01000010  1534       833
+74   0x0200004A  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass428_1                                    0x01000010  1536       835
+75   0x0200004B  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass429_0                                    0x01000010  1538       837
+76   0x0200004C  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass429_1                                    0x01000010  1541       840
+77   0x0200004D  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass429_2                                    0x01000010  1543       841
+78   0x0200004E  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass430_0                                    0x01000010  1545       843
+79   0x0200004F  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass430_1                                    0x01000010  1547       845
+80   0x02000050  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass430_2                                    0x01000010  1550       847
+81   0x02000051  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass430_3                                    0x01000010  1552       848
+82   0x02000052  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass431_0                                    0x01000010  1554       850
+83   0x02000053  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass431_1                                    0x01000010  1559       853
+84   0x02000054  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass431_2                                    0x01000010  1561       854
+85   0x02000055  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass432_0                                    0x01000010  1563       856
+86   0x02000056  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass432_1                                    0x01000010  1566       858
+87   0x02000057  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass433_0                                    0x01000010  1568       860
+88   0x02000058  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass433_1                                    0x01000010  1573       862
+89   0x02000059  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass434_0                                    0x01000010  1575       864
+90   0x0200005A  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass434_1                                    0x01000010  1579       866
+91   0x0200005B  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass437_0                                    0x01000010  1581       868
+92   0x0200005C  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass437_1                                    0x01000010  1585       871
+93   0x0200005D  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass437_2                                    0x01000010  1588       872
+94   0x0200005E  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass439_0                                    0x01000010  1590       874
+95   0x0200005F  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass439_1                                    0x01000010  1593       876
+96   0x02000060  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass439_2                                    0x01000010  1596       877
+97   0x02000061  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass441_0                                    0x01000010  1598       879
+98   0x02000062  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass441_1                                    0x01000010  1601       881
+99   0x02000063  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass441_2                                    0x01000010  1604       882
+100  0x02000064  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass442_0                                    0x01000010  1606       884
+101  0x02000065  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass442_1                                    0x01000010  1609       886
+102  0x02000066  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass442_2                                    0x01000010  1612       887
+103  0x02000067  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass494_0                                    0x01000010  1614       889
+104  0x02000068  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass494_1                                    0x01000010  1616       891
+105  0x02000069  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass494_2                                    0x01000010  1618       893
+106  0x0200006A  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass494_3                                    0x01000010  1620       898
+107  0x0200006B  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass494_4                                    0x01000010  1622       900
+108  0x0200006C  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass494_5                                    0x01000010  1624       903
+109  0x0200006D  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass509_0                                    0x01000010  1626       905
+110  0x0200006E  NestedPrivate, Sealed, BeforeFieldInit                    <get_ClientWindows>d__2                                   0x01000010  1628       908
+111  0x0200006F  NestedPrivate, Sealed, Serializable, BeforeFieldInit      <>c                                                       0x01000010  1632       916
+112  0x02000070  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass13_0                                     0x01000010  1634       919
+113  0x02000071  NestedPrivate, Sealed, BeforeFieldInit                    <>c__DisplayClass9_0                                      0x01000010  1636       921
+114  0x02000072  NestedPrivate, Sealed, Serializable, BeforeFieldInit      <>c                                                       0x01000010  1637       923
+115  0x02000073  NestedAssembly, ExplicitLayout, Sealed                    __StaticArrayInitTypeSize=6                               0x01000023  1639       926
+116  0x02000074  NestedAssembly, ExplicitLayout, Sealed                    __StaticArrayInitTypeSize=7                               0x01000023  1639       926
+117  0x02000075  NestedAssembly, ExplicitLayout, Sealed                    __StaticArrayInitTypeSize=10                              0x01000023  1639       926
+118  0x02000076  NestedAssembly, ExplicitLayout, Sealed                    __StaticArrayInitTypeSize=12                              0x01000023  1639       926
+119  0x02000077  NestedAssembly, ExplicitLayout, Sealed                    __StaticArrayInitTypeSize=13                              0x01000023  1639       926
+120  0x02000078  NestedAssembly, ExplicitLayout, Sealed                    __StaticArrayInitTypeSize=14                              0x01000023  1639       926
+121  0x02000079  NestedAssembly, ExplicitLayout, Sealed                    __StaticArrayInitTypeSize=16                              0x01000023  1639       926
+122  0x0200007A  NestedAssembly, ExplicitLayout, Sealed                    __StaticArrayInitTypeSize=17                              0x01000023  1639       926
+123  0x0200007B  NestedAssembly, ExplicitLayout, Sealed                    __StaticArrayInitTypeSize=18                              0x01000023  1639       926
+124  0x0200007C  NestedAssembly, ExplicitLayout, Sealed                    __StaticArrayInitTypeSize=20                              0x01000023  1639       926
+125  0x0200007D  NestedAssembly, ExplicitLayout, Sealed                    __StaticArrayInitTypeSize=21                              0x01000023  1639       926
+126  0x0200007E  NestedAssembly, ExplicitLayout, Sealed                    __StaticArrayInitTypeSize=22                              0x01000023  1639       926
+127  0x0200007F  NestedAssembly, ExplicitLayout, Sealed                    __StaticArrayInitTypeSize=24                              0x01000023  1639       926
+128  0x02000080  NestedAssembly, ExplicitLayout, Sealed                    __StaticArrayInitTypeSize=26                              0x01000023  1639       926
+129  0x02000081  NestedAssembly, ExplicitLayout, Sealed                    __StaticArrayInitTypeSize=30                              0x01000023  1639       926
+130  0x02000082  NestedAssembly, ExplicitLayout, Sealed                    __StaticArrayInitTypeSize=32                              0x01000023  1639       926
+131  0x02000083  NestedAssembly, ExplicitLayout, Sealed                    __StaticArrayInitTypeSize=44                              0x01000023  1639       926
+132  0x02000084  NestedAssembly, ExplicitLayout, Sealed                    __StaticArrayInitTypeSize=50                              0x01000023  1639       926
+133  0x02000085  NestedAssembly, ExplicitLayout, Sealed                    __StaticArrayInitTypeSize=65                              0x01000023  1639       926
+134  0x02000086  NestedPublic, SequentialLayout, Sealed, BeforeFieldInit   CONTEXT64                                                 0x01000023  1639       926
+135  0x02000087  NestedPublic, SequentialLayout, Sealed, BeforeFieldInit   DEBUG_EVENT                                               0x01000023  1677       926
+136  0x02000088  NestedPublic, ExplicitLayout, Sealed, BeforeFieldInit     DEBUG_EVENT_UNION                                         0x01000023  1681       926
+137  0x02000089  NestedPublic, SequentialLayout, Sealed, BeforeFieldInit   EXCEPTION_DEBUG_INFO                                      0x01000023  1682       926
+138  0x0200008A  NestedPublic, SequentialLayout, Sealed, BeforeFieldInit   EXCEPTION_RECORD                                          0x01000023  1684       926

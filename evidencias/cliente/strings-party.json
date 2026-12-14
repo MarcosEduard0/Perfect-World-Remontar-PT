@@ -1,0 +1,282 @@
+[
+  {
+    "va": "0x1414e6020",
+    "offset": 21906976,
+    "text": "CDlgTeamMain::OnCommandGTTalk, GTWaiting open"
+  },
+  {
+    "va": "0x1414e6050",
+    "offset": 21907024,
+    "text": "CDlgTeamMain::ProcessGTEnter, GTWaiting cleared"
+  },
+  {
+    "va": "0x1414e6540",
+    "offset": 21908288,
+    "text": "CDlgTeamStateHint::OnTick, wrong index, icon size %d, ownSize %d"
+  },
+  {
+    "va": "0x14156c688",
+    "offset": 22457480,
+    "text": "CECTeamMan::OnMsgHstJoinTeam"
+  },
+  {
+    "va": "0x14156c700",
+    "offset": 22457600,
+    "text": "CECHostPlayer::OnMsgHstTeamInvite, host = %d, id = %d"
+  },
+  {
+    "va": "0x14156f470",
+    "offset": 22469232,
+    "text": "CECHostPlayer::TeamInvite: reason = 3, id = %d"
+  },
+  {
+    "va": "0x14156f4a0",
+    "offset": 22469280,
+    "text": "CECHostPlayer::TeamInvite: reason = 4, id = %d"
+  },
+  {
+    "va": "0x14157fab8",
+    "offset": 22536376,
+    "text": "TeamInviteOrAskJoin, host = %d, id = %d"
+  },
+  {
+    "va": "0x14157fae0",
+    "offset": 22536416,
+    "text": "TeamInviteOrAskJoin, target has a team"
+  },
+  {
+    "va": "0x14157fb08",
+    "offset": 22536456,
+    "text": "TeamInviteOrAskJoin, target has no team"
+  },
+  {
+    "va": "0x14157fb30",
+    "offset": 22536496,
+    "text": "TeamInviteOrAskJoin, host dont know wether target is in a team"
+  },
+  {
+    "va": "0x1415aa360",
+    "offset": 22710624,
+    "text": "PROTOCOL_ARENATEAMINVITEREQUEST"
+  },
+  {
+    "va": "0x1415aa380",
+    "offset": 22710656,
+    "text": "PROTOCOL_ARENATEAMINVITE"
+  },
+  {
+    "va": "0x1415aa3a0",
+    "offset": 22710688,
+    "text": "PROTOCOL_ARENATEAMLEAVE"
+  },
+  {
+    "va": "0x1415aa3b8",
+    "offset": 22710712,
+    "text": "PROTOCOL_ARENATEAMKICKOUT"
+  },
+  {
+    "va": "0x1415aa3d8",
+    "offset": 22710744,
+    "text": "PROTOCOL_ARENATEAMCAPTAINTRANSFER"
+  },
+  {
+    "va": "0x1415abbe8",
+    "offset": 22716904,
+    "text": "TEAM_LEAVE_PARTY"
+  },
+  {
+    "va": "0x1415abc18",
+    "offset": 22716952,
+    "text": "TEAM_MEMBER_POS"
+  },
+  {
+    "va": "0x1415abf10",
+    "offset": 22717712,
+    "text": "CHANGE_TEAM_LEADER"
+  },
+  {
+    "va": "0x1415ac1d8",
+    "offset": 22718424,
+    "text": "TEAM_DISMISS_PARTY"
+  },
+  {
+    "va": "0x1415adbd0",
+    "offset": 22725072,
+    "text": "TEAM_LEADER_INVITE"
+  },
+  {
+    "va": "0x1415adbf8",
+    "offset": 22725112,
+    "text": "TEAM_MEMBER_LEAVE"
+  },
+  {
+    "va": "0x1415adc20",
+    "offset": 22725152,
+    "text": "TEAM_LEADER_CACEL_PARTY"
+  },
+  {
+    "va": "0x1415adc38",
+    "offset": 22725176,
+    "text": "TEAM_MEMBER_DATA"
+  },
+  {
+    "va": "0x1415adc88",
+    "offset": 22725256,
+    "text": "TEAM_MEMBER_PICKUP"
+  },
+  {
+    "va": "0x1415afef8",
+    "offset": 22734072,
+    "text": "FACTION_TEAM_MEMBER_COUNT_NOTIFY"
+  },
+  {
+    "va": "0x1415aff70",
+    "offset": 22734192,
+    "text": "COMMON_PARTY"
+  },
+  {
+    "va": "0x1415b64a8",
+    "offset": 22760104,
+    "text": "c2s_SendCmdTeamInvite, host = %d, id = %d"
+  },
+  {
+    "va": "0x1415bd850",
+    "offset": 22789712,
+    "text": "CECTeam::UpdateTeamData,find current menbers. m_aMembers.GetSize():%d"
+  },
+  {
+    "va": "0x1415bd8a0",
+    "offset": 22789792,
+    "text": "CECTeam::UpdateMemberInfo by GetPlayerBriefInfo,for cid = %d,profession = %d,gender = %d"
+  },
+  {
+    "va": "0x1415bd900",
+    "offset": 22789888,
+    "text": "CECTeam::UpdateMemberOrderInfo(), there is wrong data , count = %d"
+  },
+  {
+    "va": "0x1415bd950",
+    "offset": 22789968,
+    "text": "CECTeam::UpdateMemberOrderInfo(), there is wrong data ,data count = %d,member data = %d"
+  },
+  {
+    "va": "0x1415bda78",
+    "offset": 22790264,
+    "text": "CECTeamIconHandler::OnLoad(): Failed to open sprite file <%s>."
+  },
+  {
+    "va": "0x1415bdb60",
+    "offset": 22790496,
+    "text": "CECTeamMan::CreateTeam"
+  },
+  {
+    "va": "0x14168df30",
+    "offset": 23643440,
+    "text": " bytes).  To increase the limit (or to disable these warnings), see CodedInputStream::SetTotalBytesLimit() in third_party/protobuf/src/google/protobuf/io/coded_stream.h."
+  },
+  {
+    "va": "0x141b5a868",
+    "offset": 28675688,
+    "text": ".?AVCECTeamIconHandler@@"
+  },
+  {
+    "va": "0x141b753e0",
+    "offset": 28785120,
+    "text": ".?AVCDlgTeamContext@@"
+  },
+  {
+    "va": "0x141b75410",
+    "offset": 28785168,
+    "text": ".?AVCECSecondConfirm@?6??OnCommand_GroupLeave@CDlgTeamContext@@QEAAXPEBD@Z@"
+  },
+  {
+    "va": "0x141b75470",
+    "offset": 28785264,
+    "text": ".?AVCECSecondConfirm@?4??OnCommand_MakeLeader@CDlgTeamContext@@QEAAXPEBD@Z@"
+  },
+  {
+    "va": "0x141b754d0",
+    "offset": 28785360,
+    "text": ".?AVCECSecondConfirm@?4??OnCommand_Kick@CDlgTeamContext@@QEAAXPEBD@Z@"
+  },
+  {
+    "va": "0x141b75528",
+    "offset": 28785448,
+    "text": ".?AVCDlgTeamMate@@"
+  },
+  {
+    "va": "0x141b75550",
+    "offset": 28785488,
+    "text": ".?AVCDlgTeamMain@@"
+  },
+  {
+    "va": "0x141b75578",
+    "offset": 28785528,
+    "text": ".?AVCDlgTeamStateHint@@"
+  },
+  {
+    "va": "0x141b7bfb8",
+    "offset": 28812728,
+    "text": ".?AVArenaTeamInviteSuccessData@GNET@@"
+  },
+  {
+    "va": "0x141b7bff0",
+    "offset": 28812784,
+    "text": ".?AVArenaTeamKickoutSuccessData@GNET@@"
+  },
+  {
+    "va": "0x141b7c028",
+    "offset": 28812840,
+    "text": ".?AVArenaTeamLeaveSuccessData@GNET@@"
+  },
+  {
+    "va": "0x141b7c060",
+    "offset": 28812896,
+    "text": ".?AVArenaTeamCaptainTransferSuccessData@GNET@@"
+  },
+  {
+    "va": "0x141b8aec8",
+    "offset": 28873928,
+    "text": ".?AVArenaTeamInviteRequest@GNET@@"
+  },
+  {
+    "va": "0x141b8af00",
+    "offset": 28873984,
+    "text": ".?AVArenaTeamInvite@GNET@@"
+  },
+  {
+    "va": "0x141b8af30",
+    "offset": 28874032,
+    "text": ".?AVArenaTeamCaptainTransfer@GNET@@"
+  },
+  {
+    "va": "0x141b8af68",
+    "offset": 28874088,
+    "text": ".?AVArenaTeamLeave@GNET@@"
+  },
+  {
+    "va": "0x141b8af98",
+    "offset": 28874136,
+    "text": ".?AVArenaTeamKickout@GNET@@"
+  },
+  {
+    "va": "0x141b8c240",
+    "offset": 28878912,
+    "text": ".?AVCECTeam@@"
+  },
+  {
+    "va": "0x141b8c260",
+    "offset": 28878944,
+    "text": ".?AVCECTeamMember@@"
+  },
+  {
+    "va": "0x141b8c288",
+    "offset": 28878984,
+    "text": ".?AV?$APtrArray@PEAVCECTeamMember@@@@"
+  },
+  {
+    "va": "0x141b8c2c0",
+    "offset": 28879040,
+    "text": ".?AVCECTeamMan@@"
+  }
+]

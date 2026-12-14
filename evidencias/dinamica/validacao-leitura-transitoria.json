@@ -1,0 +1,18 @@
+{
+  "scope": "Teste simulado do leitor; APIs de processo substituídas, sem comandos.",
+  "checks": [
+    {
+      "check": "zero_membros_pendente_sem_percorrer_vetor",
+      "passed": true
+    },
+    {
+      "check": "acima_da_capacidade_rejeitado_sem_percorrer_vetor",
+      "passed": true
+    },
+    {
+      "check": "estado_estabilizado_preserva_lider_e_integrantes",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

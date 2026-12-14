@@ -1,0 +1,30 @@
+{
+  "scope": "Compara\u00e7\u00e3o est\u00e1tica das constantes do adaptador .NET com o PE original; sem comandos.",
+  "functions": [
+    {
+      "action": "Kick",
+      "rva": "0xcfe630",
+      "bytes": 83,
+      "matches_binary": true
+    },
+    {
+      "action": "Transfer",
+      "rva": "0xcfe430",
+      "bytes": 83,
+      "matches_binary": true
+    },
+    {
+      "action": "Leave",
+      "rva": "0xcfe690",
+      "bytes": 74,
+      "matches_binary": true
+    },
+    {
+      "action": "Invite",
+      "rva": "0xcfe5c0",
+      "bytes": 111,
+      "matches_binary": true
+    }
+  ],
+  "passed": true
+}

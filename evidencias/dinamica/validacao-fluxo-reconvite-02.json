@@ -1,0 +1,30 @@
+{
+  "scope": "Conferência offline dos registros do segundo teste e das leituras posteriores; sem novas ações.",
+  "checks": {
+    "uma_transferencia": true,
+    "uma_saida": true,
+    "um_convite": true,
+    "ordem_transferir_sair_convidar": true,
+    "referencia_original_preservada": true,
+    "convite_exclui_emissor": true,
+    "transferencia_saida_concluidas": true,
+    "nova_pt_confirmada_tres_capturas": true,
+    "mesmos_personagens_e_instancias": true,
+    "lider_original_restaurado": true
+  },
+  "passed": true,
+  "manual_acceptance": {
+    "source": "Resposta do usuário nesta conversa",
+    "text": "O convite apareceu e aceitei no jogo"
+  },
+  "invitation_monitor": {
+    "last_event": "test_stopped",
+    "error": "Contagem não validada: 0; sem percorrer vetor",
+    "note": "Monitor interrompido em contagem transitória zero; resultado de negócio confirmado posteriormente somente por leitura. Registro original preservado."
+  },
+  "evidence": [
+    "evidencias/dinamica/transferencia-saida-teste-02.jsonl",
+    "evidencias/dinamica/convite-original-teste-02.jsonl",
+    "evidencias/dinamica/reconvite-confirmacao-leitura-02.json"
+  ]
+}

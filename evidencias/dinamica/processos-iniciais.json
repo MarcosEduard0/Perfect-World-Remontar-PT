@@ -1,0 +1,23 @@
+{
+    "captured_utc":  "2026-12-13T22:00:36.2556610Z",
+    "scope":  "Identificação de processos e hash do arquivo em disco; sem leitura dos campos de personagem e sem ações",
+    "executable_sha256":  "64aa608360362ec6db58d03fb35c4ef78ced4d61b4c11c5a046d17ba55373558",
+    "matches_analyzed_beta":  true,
+    "processes":  [
+                      {
+                          "pid":  42916,
+                          "window_title":  "The Classic PW 1.8.7",
+                          "executable_path":  "C:\\Users\\Marcos Eduardo\\Documents\\The Classic PW 1.8.7\\x64\\elementclient_64_beta.exe",
+                          "start_time_utc":  "2026-12-13T21:58:57.2059870Z",
+                          "module_base":  "0x140000000"
+                      },
+                      {
+                          "pid":  77504,
+                          "window_title":  "Main | WR ",
+                          "executable_path":  "C:\\Users\\Marcos Eduardo\\Documents\\The Classic PW 1.8.7\\x64\\elementclient_64_beta.exe",
+                          "start_time_utc":  "2026-12-13T20:49:31.0990750Z",
+                          "module_base":  "0x140000000"
+                      }
+                  ],
+    "pending":  "Nomes dos personagens, líder e correspondência com as janelas a confirmar com o usuário"
+}

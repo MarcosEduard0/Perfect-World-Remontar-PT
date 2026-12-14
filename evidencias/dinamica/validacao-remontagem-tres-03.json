@@ -1,0 +1,21 @@
+{
+  "scope": "Conferência offline do teste autorizado com três; sem repetir ações.",
+  "checks": {
+    "uma_expulsao_uma_transferencia_uma_saida_dois_convites": true,
+    "somente_lider_original_recebe_comandos": true,
+    "snapshot_original_preservado": true,
+    "convites_incluem_expulso_e_parceiro": true,
+    "nova_pt_confirmada_nos_tres": true,
+    "transicoes_confirmadas_antes_dos_proximos_comandos": true,
+    "leitura_transitoria_aguardada": true,
+    "concluido_sem_repeticao_ou_parada": true
+  },
+  "passed": true,
+  "log": "evidencias/dinamica/remontagem-tres-teste-03.jsonl",
+  "request_counts": {
+    "kick": 1,
+    "transfer": 1,
+    "leave": 1,
+    "invite": 2
+  }
+}

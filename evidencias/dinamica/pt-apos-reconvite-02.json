@@ -1,0 +1,70 @@
+{
+  "captured_utc": "2026-12-13T22:46:50.465956+00:00",
+  "scope": "Somente consulta/leitura; sem escrita, chamada remota ou comandos de PT.",
+  "processes": [
+    {
+      "pid": 42916,
+      "creation_filetime": 134416727372059870,
+      "image_sha256": "64aa608360362ec6db58d03fb35c4ef78ced4d61b4c11c5a046d17ba55373558",
+      "module_base": "0x140000000",
+      "game": "0x141c43390",
+      "run": "0x1ac9daa0",
+      "host": "0xb31da020",
+      "player_id": 382720,
+      "team": "0xd1582ce0",
+      "host_vtable": "0x14156e440",
+      "team_getter_va": "0x140ac47b0",
+      "team_present": true,
+      "team_vtable": "0x1415bd840",
+      "leader_id": 382720,
+      "member_count": 2,
+      "members": [
+        {
+          "index": 0,
+          "address": "0x3607260",
+          "id": 382720
+        },
+        {
+          "index": 1,
+          "address": "0x3607520",
+          "id": 667936
+        }
+      ],
+      "is_leader": true,
+      "stable_on_recheck": true,
+      "ids_consistent": true
+    },
+    {
+      "pid": 77504,
+      "creation_filetime": 134416685710990750,
+      "image_sha256": "64aa608360362ec6db58d03fb35c4ef78ced4d61b4c11c5a046d17ba55373558",
+      "module_base": "0x140000000",
+      "game": "0x141c43390",
+      "run": "0x1a13df30",
+      "host": "0x994e99310",
+      "player_id": 667936,
+      "team": "0x14eaf8220",
+      "host_vtable": "0x14156e440",
+      "team_getter_va": "0x140ac47b0",
+      "team_present": true,
+      "team_vtable": "0x1415bd840",
+      "leader_id": 382720,
+      "member_count": 2,
+      "members": [
+        {
+          "index": 0,
+          "address": "0x148ff4250",
+          "id": 382720
+        },
+        {
+          "index": 1,
+          "address": "0x148ff4040",
+          "id": 667936
+        }
+      ],
+      "is_leader": false,
+      "stable_on_recheck": true,
+      "ids_consistent": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+# Ferramentas instaladas e caches; os arquivos permanecem no disco.
+/ferramentas/bin/
+/ferramentas/python_libs/
+__pycache__/
+*.pyc
+/.vs/
+/.venv/
+
+# Banco Ghidra local: preservar junto ao .gpr e incluir no backup.
+# Exportações textuais e logs em evidencias/ e investigacao/ ficam disponíveis.
+/investigacao/ghidra/*.rep/
+/investigacao/ghidra/cache/
+*.lock
+*.lock~
+
+# Compilação e publicação do protótipo .NET.
+**/bin/
+**/obj/
+/app/
+/artifacts/

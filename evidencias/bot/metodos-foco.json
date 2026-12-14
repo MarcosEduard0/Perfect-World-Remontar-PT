@@ -1,0 +1,158 @@
+[
+  {
+    "token": "0x06000010",
+    "rva": "0x00000000",
+    "name": "WaitForSingleObject",
+    "exit_code": 0
+  },
+  {
+    "token": "0x06000017",
+    "rva": "0x00002637",
+    "name": "WaitForSingleObject",
+    "exit_code": 0
+  },
+  {
+    "token": "0x0600003F",
+    "rva": "0x00000000",
+    "name": "WaitForSingleObject",
+    "exit_code": 0
+  },
+  {
+    "token": "0x06000061",
+    "rva": "0x00002FC9",
+    "name": "SairDoGrupo",
+    "exit_code": 0
+  },
+  {
+    "token": "0x06000062",
+    "rva": "0x00003000",
+    "name": "Entregarlider",
+    "exit_code": 0
+  },
+  {
+    "token": "0x06000069",
+    "rva": "0x00003254",
+    "name": "ExpulsarDoGrupo",
+    "exit_code": 0
+  },
+  {
+    "token": "0x0600006A",
+    "rva": "0x000032B0",
+    "name": "SendGroup",
+    "exit_code": 0
+  },
+  {
+    "token": "0x060000BD",
+    "rva": "0x00005BAC",
+    "name": "sendPacket",
+    "exit_code": 0
+  },
+  {
+    "token": "0x060000DE",
+    "rva": "0x00006864",
+    "name": "ReadMultPointAddres",
+    "exit_code": 0
+  },
+  {
+    "token": "0x060000E4",
+    "rva": "0x00006938",
+    "name": "ReadString",
+    "exit_code": 0
+  },
+  {
+    "token": "0x060000EA",
+    "rva": "0x00006A00",
+    "name": "ReadMultPointerString",
+    "exit_code": 0
+  },
+  {
+    "token": "0x0600011C",
+    "rva": "0x00006F7C",
+    "name": "ReadMultPointAddres",
+    "exit_code": 0
+  },
+  {
+    "token": "0x06000123",
+    "rva": "0x0000706C",
+    "name": "ReadString",
+    "exit_code": 0
+  },
+  {
+    "token": "0x06000129",
+    "rva": "0x00007134",
+    "name": "ReadMultPointerString",
+    "exit_code": 0
+  },
+  {
+    "token": "0x06000153",
+    "rva": "0x00000000",
+    "name": "WaitForSingleObject",
+    "exit_code": 0
+  },
+  {
+    "token": "0x0600017C",
+    "rva": "0x00008DFC",
+    "name": "Hotkey",
+    "exit_code": 0
+  },
+  {
+    "token": "0x06000181",
+    "rva": "0x000091DC",
+    "name": "WndProc",
+    "exit_code": 0
+  },
+  {
+    "token": "0x06000219",
+    "rva": "0x0000D784",
+    "name": "SalvarTeclas",
+    "exit_code": 0
+  },
+  {
+    "token": "0x0600021A",
+    "rva": "0x0000D970",
+    "name": "CarregarTeclas",
+    "exit_code": 0
+  },
+  {
+    "token": "0x0600024D",
+    "rva": "0x0000EB94",
+    "name": "txt_remontarpt_KeyDown",
+    "exit_code": 0
+  },
+  {
+    "token": "0x060002BB",
+    "rva": "0x0001840C",
+    "name": "ArrayPT",
+    "exit_code": 0
+  },
+  {
+    "token": "0x0600030C",
+    "rva": "0x00018DEC",
+    "name": "closure-remontar",
+    "exit_code": 0
+  },
+  {
+    "token": "0x06000330",
+    "rva": "0x000191FA",
+    "name": "closure-remontar",
+    "exit_code": 0
+  },
+  {
+    "token": "0x06000331",
+    "rva": "0x0001920F",
+    "name": "closure-remontar",
+    "exit_code": 0
+  },
+  {
+    "token": "0x06000332",
+    "rva": "0x0001921D",
+    "name": "closure-remontar",
+    "exit_code": 0
+  },
+  {
+    "token": "0x06000334",
+    "rva": "0x0001923D",
+    "name": "closure-remontar",
+    "exit_code": 0
+  }
+]

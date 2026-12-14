@@ -1,0 +1,21 @@
+{
+  "binary_sha256": {
+    "Bot onmyown.exe": "2cfb11844bde53050565c7c5009d1c92016a80ddb46c0b65d45ebdc8b7c81626",
+    "elementclient_64_beta.exe": "64aa608360362ec6db58d03fb35c4ef78ced4d61b4c11c5a046d17ba55373558"
+  },
+  "bot_packet_target_va": "0x140e76630",
+  "beta_function": "FUN_140e76630",
+  "evidence": "ghidra/decompiled.c e bytes RTTI no PE beta, TypeDescriptor+16",
+  "type_descriptors": [
+    {
+      "type_descriptor_va": "0x141b59c38",
+      "name": ".?AUData@Rpc@GNET@@"
+    },
+    {
+      "type_descriptor_va": "0x141b91f28",
+      "name": ".?AVGFactionHostile@GNET@@"
+    }
+  ],
+  "interpretation": "Rotina de conversão de tipos/cópia de campos; forte evidência de perfil incompatível.",
+  "runtime_compatibility": "Não testada; origem do perfil e eventuais componentes externos não determinados."
+}

@@ -1,0 +1,31 @@
+{
+  "path": "C:\\Users\\Marcos Eduardo\\Desktop\\Programas PW\\Projetos\\Perfect World Remontar PT\\entradas\\binarios\\Bot onmyown.exe",
+  "sha256": "2cfb11844bde53050565c7c5009d1c92016a80ddb46c0b65d45ebdc8b7c81626",
+  "file_size": 674304,
+  "machine": "0x8664",
+  "architecture": "x64",
+  "pe_kind": "PE32+",
+  "preferred_image_base": "0x140000000",
+  "image_size": 688128,
+  "sections": [
+    {
+      "name": ".text",
+      "rva": 8192,
+      "virtual_size": 645120,
+      "raw_size": 645120,
+      "raw_offset": 512,
+      "sha256": "3d3998628d0782f2a45f00bf37b2c8499c882f89f57934cb09983541a9785e56"
+    },
+    {
+      "name": ".rsrc",
+      "rva": 655360,
+      "virtual_size": 28312,
+      "raw_size": 28672,
+      "raw_offset": 645632,
+      "sha256": "bdcc84fb450f4d1c488f06aabee38cd8d75a01029b0a44c73a7a3c631f049895"
+    }
+  ],
+  "trailing_data_offset": 674304,
+  "trailing_data_size": 0,
+  "trailing_data_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

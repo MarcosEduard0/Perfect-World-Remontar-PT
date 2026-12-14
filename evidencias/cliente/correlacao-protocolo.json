@@ -1,0 +1,104 @@
+{
+  "scope": "Comandos lógicos estáticos; não comprova bytes finais no fio nem versão do servidor em uso.",
+  "version_context": "Usuário confirmou que o bot é de outra versão e não funciona nesta.",
+  "source_root_relative": "../../Codigos PW/codigo_fonte/source/cgame",
+  "source_files": [
+    {
+      "path": "common/types.h",
+      "sha256": "75092d56c76cfa45d1192c0ad40cbbf050fbc2786bd279bf2899d35bd5b10b09"
+    },
+    {
+      "path": "common/protocol.h",
+      "sha256": "ad0da6c6b5a462c0886407096b99b46740f34705b5eeaccfe8f5ea9fbf1a9690"
+    },
+    {
+      "path": "common/protocol/c2s_header.h",
+      "sha256": "77f633334d186cca422066e5c7aba69c61d5e4616a3ae6920f4fdf1d568e4e14"
+    },
+    {
+      "path": "common/protocol/c2s_source.h",
+      "sha256": "f4f3c3dcedf706787493f11cb66bc77e0ab96fb44f8611a818fb59adf8c25d27"
+    },
+    {
+      "path": "common/protocol/s2c_header.h",
+      "sha256": "619fc13eeeee5dc59e8bc1f5c6fff05eb68c07ced433c989c2bd7ee077ff0a0f"
+    },
+    {
+      "path": "common/protocol/s2c_source.h",
+      "sha256": "8d196c16bbddc3c63f2e5803c5c4601c44a5257f4933c19e6a5905b687ebab01"
+    },
+    {
+      "path": "gs/playercmd.cpp",
+      "sha256": "93a721b9794dc6020b2e554de5d43506543f9c48ecbd1646ce2e29350dcd78af"
+    },
+    {
+      "path": "gs/playerteam.cpp",
+      "sha256": "b1fc30e6c820acebce5fad2f80154d347dcdd28277c317fe80a824bdc1b626fb"
+    },
+    {
+      "path": "gs/playerteam.h",
+      "sha256": "5164e967dc00b1befdc6c1aa6513d119b8de3d2b20e318f6057e0ba1df7eaf80"
+    },
+    {
+      "path": "gs/player_imp.h",
+      "sha256": "d9190d01939bf95b6ac5fc1d5e1fc2aa03c3894b80dcc8ae9f70db28f9fe0ddf"
+    },
+    {
+      "path": "gs/player_dispatcher.cpp",
+      "sha256": "558b095f4b748876e984afe0efed2f2248ac2c650163c6cbe4a6776ce8550474"
+    }
+  ],
+  "commands": [
+    {
+      "operation": "Convidar",
+      "symbol": "TEAM_INVITE",
+      "source_code": 27,
+      "bot_code": 27,
+      "beta_logical_code": 27,
+      "beta_function_va": "0x140cfe5c0",
+      "bot_request_size": 6,
+      "server_handler": "gs/playercmd.cpp:1969-1999",
+      "identifiers_match": true
+    },
+    {
+      "operation": "Expulsar",
+      "symbol": "TEAM_KICK_MEMBER",
+      "source_code": 31,
+      "bot_code": 31,
+      "beta_logical_code": 31,
+      "beta_function_va": "0x140cfe630",
+      "bot_request_size": 6,
+      "server_handler": "gs/playercmd.cpp:2060-2074",
+      "identifiers_match": true
+    },
+    {
+      "operation": "Transferir liderança",
+      "symbol": "TEAM_CHANGE_LEADER",
+      "source_code": 72,
+      "bot_code": 72,
+      "beta_logical_code": 72,
+      "beta_function_va": "0x140cfe430",
+      "bot_request_size": 6,
+      "server_handler": "gs/playercmd.cpp:3146-3160",
+      "identifiers_match": true
+    },
+    {
+      "operation": "Sair",
+      "symbol": "TEAM_LEAVE_PARTY",
+      "source_code": 30,
+      "bot_code": 30,
+      "beta_logical_code": 30,
+      "beta_function_va": "0x140cfe690",
+      "bot_request_size": 2,
+      "server_handler": "gs/playercmd.cpp:2036-2049",
+      "identifiers_match": true
+    }
+  ],
+  "transport": {
+    "wrapper_va": "0x140e0d010",
+    "conditional_command_transform_va": "0x140df6140",
+    "submission_va": "0x140e0d1c0",
+    "lower_send_candidate_va": "0x140e0c090",
+    "status": "Sem validação dinâmica; transformação e fluxo até socket não fechados."
+  }
+}

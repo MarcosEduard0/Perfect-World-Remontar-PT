@@ -1,0 +1,30 @@
+{
+    "captured_utc":  "2026-12-13T23:54:53.8264440Z",
+    "scope":  "Identificação dos três processos reiniciados; sem comandos",
+    "processes":  [
+                      {
+                          "pid":  624,
+                          "window_title":  "The Classic PW 1.8.7",
+                          "executable_path":  "C:\\Users\\Marcos Eduardo\\Documents\\The Classic PW 1.8.7\\x64\\elementclient_64_beta.exe",
+                          "start_time_utc":  "2026-12-13T23:50:46.2944170Z",
+                          "module_base":  "0x140000000",
+                          "executable_sha256":  "64aa608360362ec6db58d03fb35c4ef78ced4d61b4c11c5a046d17ba55373558"
+                      },
+                      {
+                          "pid":  44356,
+                          "window_title":  "The Classic PW 1.8.7",
+                          "executable_path":  "C:\\Users\\Marcos Eduardo\\Documents\\The Classic PW 1.8.7\\x64\\elementclient_64_beta.exe",
+                          "start_time_utc":  "2026-12-13T23:50:42.2615339Z",
+                          "module_base":  "0x140000000",
+                          "executable_sha256":  "64aa608360362ec6db58d03fb35c4ef78ced4d61b4c11c5a046d17ba55373558"
+                      },
+                      {
+                          "pid":  81944,
+                          "window_title":  "The Classic PW 1.8.7",
+                          "executable_path":  "C:\\Users\\Marcos Eduardo\\Documents\\The Classic PW 1.8.7\\x64\\elementclient_64_beta.exe",
+                          "start_time_utc":  "2026-12-13T23:52:04.8681607Z",
+                          "module_base":  "0x140000000",
+                          "executable_sha256":  "64aa608360362ec6db58d03fb35c4ef78ced4d61b4c11c5a046d17ba55373558"
+                      }
+                  ]
+}

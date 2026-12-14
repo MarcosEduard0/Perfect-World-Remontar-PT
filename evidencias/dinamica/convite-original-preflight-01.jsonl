@@ -1,0 +1,2 @@
+{"utc": "2026-12-13T22:32:43.050322+00:00", "event": "original_snapshot_preserved", "reference": "evidencias/dinamica/transferencia-saida-teste-01.jsonl", "reference_sha256": "3507a9f517d6b8cc89e497fdcd7c823bac0b64a4338eebc8dae0a4d8109c726e", "original_ids": [382720, 667936], "source_pid": 42916, "source_id": 382720, "recipients": [667936]}
+{"utc": "2026-12-13T22:32:43.146584+00:00", "event": "test_stopped", "error": "A PT já mudou; não convidar automaticamente", "note": "Sem repetir solicitação ou aceitar pelo outro cliente"}

@@ -1,0 +1,56 @@
+[
+  {
+    "candidate": "0x140cfe690",
+    "reason": "Leave helper FUN_1407705e0 calls this target",
+    "entry": "0x140cfe690",
+    "end": "0x140cfe6da",
+    "unwind": "0x1419bc810"
+  },
+  {
+    "candidate": "0x140df6140",
+    "reason": "Transport FUN_140e0d010 conditionally transforms command",
+    "unresolved": "No .pdata bounds; no function created arbitrarily"
+  },
+  {
+    "candidate": "0x140e0d1c0",
+    "reason": "Transport FUN_140e0d010 submits wrapped request",
+    "entry": "0x140e0d1c0",
+    "end": "0x140e0d334",
+    "unwind": "0x1419f46a8"
+  },
+  {
+    "candidate": "0x140cfe430",
+    "reason": "MakeLeader handler FUN_1407701f0 calls this target",
+    "entry": "0x140cfe430",
+    "end": "0x140cfe483",
+    "unwind": "0x1419bc88c"
+  },
+  {
+    "candidate": "0x140cfe630",
+    "reason": "Kick handler FUN_1407700c0 calls this target",
+    "entry": "0x140cfe630",
+    "end": "0x140cfe683",
+    "unwind": "0x1419bc818"
+  },
+  {
+    "candidate": "0x1407705e0",
+    "reason": "GroupLeave handler FUN_14076ffc0 calls this target",
+    "entry": "0x1407705e0",
+    "end": "0x140770603",
+    "unwind": "0x1418a9a40"
+  },
+  {
+    "candidate": "0x140e0d010",
+    "reason": "TeamInvite FUN_140cfe5c0 calls this transport target",
+    "entry": "0x140e0d010",
+    "end": "0x140e0d115",
+    "unwind": "0x1419f45c0"
+  },
+  {
+    "candidate": "0x140cfe5c0",
+    "reason": "Previously exported TeamInvite for comparison",
+    "entry": "0x140cfe5c0",
+    "end": "0x140cfe62f",
+    "unwind": "0x1419bc7e8"
+  }
+]
