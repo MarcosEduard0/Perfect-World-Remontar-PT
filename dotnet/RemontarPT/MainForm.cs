@@ -48,6 +48,11 @@ internal sealed class MainForm : Form
         catch (Exception ex) { _settings = new(); _startupError = ex; }
 
         Text = "Remontar PT";
+        using (var iconStream = typeof(MainForm).Assembly.GetManifestResourceStream("RemontarPT.ApplicationIcon.ico")
+            ?? throw new InvalidOperationException("Ícone da aplicação não encontrado."))
+        {
+            Icon = new Icon(iconStream);
+        }
         Font = new Font("Segoe UI", 9.5f);
         BackColor = Color.FromArgb(247, 248, 250);
         ClientSize = new Size(444, 221);

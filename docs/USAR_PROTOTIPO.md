@@ -1,5 +1,7 @@
 # Remontar PT — versão inicial 1.0.0
 
+O arquivo `remontar.ico`, na raiz do projeto, é incorporado como ícone do executável e da janela durante a compilação.
+
 ## Utilização
 
 1. Abra [RemontarPT.exe](../app/RemontarPT.exe).
